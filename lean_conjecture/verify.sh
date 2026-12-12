@@ -39,6 +39,7 @@ echo "Running trust-level-0 (-t0) kernel axiom audits..."
 "${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 Conjecture/NeonAudit.lean > .lake/verification/neon_audit.log
 "${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 Conjecture/Astra63Audit.lean > .lake/verification/astra63_audit.log
 "${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 Conjecture/Astra63ExploreAudit.lean > .lake/verification/astra63_explore_audit.log
+"${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 Conjecture/Astra63CHTAudit.lean > .lake/verification/astra63_cht_audit.log
 
 LEAN_PATH="$PROOF_LIB${LEAN_PATH:+:$LEAN_PATH}" \
   "${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 integration/SweepAdapter.lean > .lake/verification/sweep_adapter.log

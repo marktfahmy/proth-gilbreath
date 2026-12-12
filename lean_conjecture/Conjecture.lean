@@ -72,3 +72,7 @@ import Conjecture.ExploreLabScale
 import Conjecture.ExploreLabTile
 import Conjecture.ExploreNewton
 import Conjecture.BendWindows
+import Conjecture.PaletteProjection
+import Conjecture.SortedPeel
+import Conjecture.GuardDrift
+import Conjecture.BlockStretch
