@@ -1,0 +1,28 @@
+# Compiled binaries and objects
+/gilbreath_gpu
+/spot_check
+*.o
+*.so
+*.out
+
+# Large runtime checkpoints and root-level run logs
+/checkpoint/
+/sweep_1e17.log
+/verify_and_bench.log
+/*.DONE
+
+# Lean 4 / Lake build caches and logs
+lean_proof/.lake/
+lean_proof/build.log
+lean_proof/kernel_audit.log
+*.olean
+*.ilean
+*.olean.hash
+*.trace
+*.hash
+
+# Python bytecode & OS metadata
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store

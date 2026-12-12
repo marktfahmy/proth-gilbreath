@@ -1,0 +1,123 @@
+# Verification of Gilbreath's Conjecture up to $10^{17}$
+
+This repository contains the GPU verification engine, complete Lean 4.36 formal soundness proof of the verification algorithm, milestone data, and standalone replication/audit tooling for verifying **Gilbreath's Conjecture** for all primes up to **$10^{17}$**:
+
+- **Certified range:** $[2,\, 10^{17}]$ ($\pi(10^{17}) = 2{,}623{,}557{,}157{,}654{,}233$, exact match to OEIS A006880)
+- **Observed bounds:** Global $G = 1199$, global window settlement $K = 1199 \le W = 4096$, maximal prime gap $= 1220$
+- **Super-segments audited:** `6,209,576` contiguous blocks with `0` overflows, `0` unresolved windows, and `0` seam mismatches
+- **Algorithm verification:** **58 Lean 4 modules / 1,237 public theorems** verified at kernel trust level 0 (`-t0`, standard axioms only: `propext`, `Classical.choice`, `Quot.sound`)
+
+For full mathematical and engineering details, see [ALGORITHM_REPORT.md](ALGORITHM_REPORT.md).
+
+---
+
+## Repository Structure
+
+```text
+.
+├── ALGORITHM_REPORT.md        # Technical report on the GPU algorithm, Lean 4 proof, and 10^17 results
+├── Makefile                   # Portable build for gilbreath_gpu (CUDA) and spot_check (CPU-only C++17)
+├── run_verify_and_bench.sh    # Runs 10^13 Odlyzko verification + multi-height GPU benchmark
+├── run_sweep_1e17.sh          # Runs the full monotonic, resumable GPU sweep to 10^17
+├── src/
+│   ├── common.h               # Mod-30 wheel geometry, Barrett helpers, CPU base-prime sieve, SplitMix64
+│   ├── cpu_ref.h              # Exact CPU segmented sieve and integer Gilbreath difference reference
+│   ├── gpu_sieve.cuh          # Phase 1: multi-tier mod-30 GPU segmented sieve & gap compaction
+│   ├── gpu_phase2.cuh         # Phase 2: exact half2 Pass 2A screen + exact uint16 Pass 2B fallback
+│   ├── main.cu                # Host orchestrator, seam verification, checkpointing, and test suite
+│   ├── prof_sieve.cu          # Micro-benchmarking utility for Phase 1 sieve kernels
+│   └── spot_check.cpp         # Standalone GPU-free C++17 CPU spot-checker for blocks.tsv
+├── scripts/
+│   └── verify_checkpoint.sh   # Automated SHA-256 + full seam audit + CPU spot-check on blocks.tsv
+├── data/
+│   ├── milestones.log         # Certified milestones from 10^10 through 10^17
+│   ├── trace_snapshot.json    # Full structural audit JSON for all 6,209,576 completed blocks
+│   ├── blocks.tsv.sha256      # SHA-256 checksums for blocks.tsv and blocks.tsv.zst
+│   └── verify_and_bench.log   # Recorded 10^13 verification and 2-GPU benchmark output
+└── lean_proof/                # Complete Lean 4.36 formal soundness proof of the verification algorithm
+    ├── Gilbreath.lean
+    ├── Gilbreath/*.lean       # 58 kernel-verified Lean 4 modules (1,237 public theorems)
+    ├── verify.sh              # Clean rebuild + trust-level-0 axiom & source-manifest audit
+    ├── check_trace.py         # Full structural & seam verifier for checkpoint/blocks.tsv
+    └── ...
+```
+
+Every script resolves paths dynamically relative to the repository root, so you can clone this repository into **any directory** and run every command below without modifying any file.
+
+---
+
+## 1. Downloading & Auditing the Full $10^{17}$ Checkpoint (`blocks.tsv`)
+
+Because the complete checkpoint trace `blocks.tsv` is **1.3 GB** (`1,328,428,876` bytes, exceeding GitHub's 100 MB file limit), it is hosted externally along with a `zstd`-compressed copy (`354 MB`) and SHA-256 checksum:
+
+- **Uncompressed (`1.3 GB`):** https://marktfahmy.ca/reference/blocks.tsv
+- **Compressed (`354 MB`, recommended):** https://marktfahmy.ca/reference/blocks.tsv.zst
+- **SHA-256 checksum:** https://marktfahmy.ca/reference/blocks.tsv.sha256
+
+### Download (Compressed — Fastest)
+
+```bash
+mkdir -p checkpoint
+curl -L https://marktfahmy.ca/reference/blocks.tsv.zst -o checkpoint/blocks.tsv.zst
+zstd -d checkpoint/blocks.tsv.zst -o checkpoint/blocks.tsv
+```
+
+*(Or download uncompressed directly: `curl -L https://marktfahmy.ca/reference/blocks.tsv -o checkpoint/blocks.tsv`.)*
+
+### Run Full Offline Structural Audit & Independent CPU Spot-Checks (No GPU Required)
+
+```bash
+./scripts/verify_checkpoint.sh
+```
+
+This performs three independent checks with no GPU required:
+1. Verifies the SHA-256 of `checkpoint/blocks.tsv` matches `bd27332698495ade4bf3b9d34505252fab358c5c2a591406c0c2800262526d6b`.
+2. Runs `lean_proof/check_trace.py` across all **6,209,576** super-segments to verify gap-free contiguity to $10^{17}$, overlapping halo-seam equality, zero overflows/unresolved blocks, exact cumulative $\pi(10^{17}) = 2{,}623{,}557{,}157{,}654{,}233$, and independent CPU initialization on $[2, 3{,}932{,}160)$.
+3. Compiles and runs `spot_check` (`src/spot_check.cpp`), an independent pure-C++17 segmented odd sieve + exact integer Gilbreath verifier, checking exact prime counts, boundary primes, `max_gap`, binary settlement depth, and the exact 64-bit ordered SplitMix64 `gap_digest` on selected blocks.
+
+You can also spot-check arbitrary random blocks or the global record-$G$ / record-gap blocks on CPU:
+
+```bash
+make spot_check
+./spot_check --checkpoint checkpoint/blocks.tsv --record --random 5 --seed 12345
+```
+
+---
+
+## 2. Reproducing the Lean 4 Formal Algorithm Proof (`-t0`)
+
+Requires [elan](https://github.com/leanprover/elan) (which automatically installs the toolchain pinned in `lean_proof/lean-toolchain`, `leanprover/lean4:v4.36.0`) and Python 3.
+
+```bash
+./lean_proof/verify.sh
+```
+
+This executes:
+1. `refresh_audit.py` — regenerates `Gilbreath/AxiomsAudit.lean` and `theorem_inventory.json`.
+2. Clean `lake --no-cache build` (capped to $\le 4$ CPU cores via `LEAN_NUM_THREADS=4` and `taskset` when available).
+3. Trust-level-0 kernel audit (`lake env lean -j1 -M4096 -t0 Gilbreath/AxiomsAudit.lean`).
+4. `check_dependencies.py` — verifies all **1,237** theorems depend strictly on `{propext, Classical.choice, Quot.sound}` and that `Gilbreath.gilbreath_algorithm_sound` is checked.
+5. `verify_artifacts.py` — verifies clean build logs, zero prohibited keywords (`sorry`, `admit`, `axiom`, `ofReduceBool`, `trustCompiler`), and exact SHA-256 hashes of all production source files in `lean_proof/source_manifest.json`.
+
+---
+
+## 3. Reproducing the GPU Verification & Full $10^{17}$ Sweep
+
+Requires an NVIDIA CUDA toolkit (`nvcc`) and one or more CUDA-capable GPUs. By default `Makefile` targets Hopper (`CUDA_ARCH=sm_90`); override for other architectures (e.g., `make CUDA_ARCH=sm_80` for A100 or `make CUDA_ARCH=native`).
+
+### Build and Run the $10^{13}$ Verification + Benchmark Suite
+
+```bash
+make CUDA_ARCH=sm_90
+TEST_GPU=0 BENCH_GPUS=0,1 ./run_verify_and_bench.sh
+```
+
+On an H100 NVL, the contiguous $[2, 10^{13}]$ verification reproduces Odlyzko's 1993 record ($\pi(10^{13}) = 346{,}065{,}536{,}839$, $G = 635$, max gap $= 674$) in ~25 seconds alongside all CPU-vs-GPU window tests.
+
+### Run the Contiguous Sweep to $10^{17}$
+
+```bash
+GPUS=0,1 LIMIT=100000000000000000 ./run_sweep_1e17.sh
+```
+
+The sweep writes monotonic, crash-resumable progress to `checkpoint/blocks.tsv` and milestone summaries to `checkpoint/milestones.log`. Restarting the command automatically resumes from the last committed contiguous frontier (and can also resume upward to higher limits by increasing `LIMIT`).

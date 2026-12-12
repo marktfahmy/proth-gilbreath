@@ -1,0 +1,8 @@
+name = "gilbreathProof"
+version = "0.1.0"
+defaultTargets = ["Gilbreath"]
+
+[[lean_lib]]
+name = "Gilbreath"
+moreLeanArgs = ["-j1", "-M4096"]
+

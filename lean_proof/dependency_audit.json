@@ -1,0 +1,13 @@
+{
+  "declarations_requested": 1237,
+  "declarations_checked": 1237,
+  "missing_declarations": [],
+  "unexpected_dependencies": {},
+  "allowed_dependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "all_dependencies_standard": true,
+  "end_to_end_algorithm_theorem_kernel_checked": true
+}

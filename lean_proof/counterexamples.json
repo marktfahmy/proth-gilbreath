@@ -1,0 +1,12 @@
+{
+  "total_gaps": 4353,
+  "num_core_blocks": 1,
+  "tile_in_len": 4353,
+  "tracked_core_len": 1024,
+  "K_window": 301,
+  "full_domain_G": 301,
+  "true_tracked_core_G": 1,
+  "fast_reported_G": 257,
+  "all_inputs_positive_and_at_most_2048": true,
+  "comes_from_actual_primes": "not established"
+}

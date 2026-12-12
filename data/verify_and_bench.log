@@ -1,0 +1,66 @@
+=== [1/2] Full 10^13 Odlyzko Verification (GPU 0) ===
+Thu Dec 10 03:52:44 AM EST 2026
+=== Running Exhaustive Verification Suite (Optimized Engine) on GPU 0 ===
+[PASS] Base primes up to 10^9+4096: pi(10^9) = 50847534 (expected 50847534) in 1.87 s
+[PASS] Window low (~2M)           : primes=507565 (exact!), gap=154 | 2pass(K=257,G=257, act=0/376) | CPU(K=135,G=135)
+[PASS] Window ~10^13              : primes=262997 (exact!), gap=350 | 2pass(K=257,G=257, act=0/193) | CPU(K=235,G=235)
+[PASS] Window ~10^17              : primes=802931 (exact!), gap=630 | 2pass(K=557,G=557, act=115/736) | CPU(K=557,G=557)
+       -> S0=384 screen verified exact: K=557, G=557 (act=10/736)
+[PASS] Window 1,442-gap (~8.04e17): primes=190403 (exact!), gap=1442 | 2pass(K=1083,G=1083, act=20/140) | CPU(K=1083,G=1083)
+       -> S0=384 screen verified exact: K=1083, G=1083 (act=5/140)
+[PASS] Window ~10^18              : primes=189590 (exact!), gap=466 | 2pass(K=276,G=276, act=15/139) | CPU(K=279,G=276)
+[PASS] Multi-coarse-bucket (128 segs @ 10^17): seg0 & seg65 exact! (act=758/6233 = 12.2%)
+[PASS] Row-65 bit-exact + Astra (0,5,3,2) verified: K=557
+
+--- End-to-End Contiguous Verification [2, 10000000000000] ---
+[DONE] [2, 10000000000000]: pi=346065536839, G=635, K=635, max_gap=674 in 24.80 s (0.403 T ints/s)
+[PASS] EXACT Odlyzko 1993 record match at 10^13: pi=346,065,536,839, G=635!
+=== ALL VERIFICATION TESTS PASSED! ===
+
+=== [2/2] Multi-Height Certified Throughput Benchmark (GPUs 0,1) ===
+Thu Dec 10 03:53:16 AM EST 2026
+=== Benchmarking Optimized Engine on 2 GPU(s) ===
+Generated pi(10^9+4096)=50847728 base primes in 1.32 s
+
+--- Parameter Sweep on GPU 0 at height 10^17 (N_SEG=4096, ~8.05B ints) ---
+  P_cut= 32768, P_priv= 256: 0.298 T ints/s/card  (scatter= 10.1ms sieve= 12.5ms compact= 0.9ms p2= 3.5ms total= 27.0ms | p2b=0.3%)
+  P_cut= 32768, P_priv= 512: 0.299 T ints/s/card  (scatter= 10.0ms sieve= 12.5ms compact= 0.9ms p2= 3.5ms total= 26.9ms | p2b=0.3%)
+  P_cut= 65536, P_priv= 256: 0.312 T ints/s/card  (scatter=  9.1ms sieve= 12.2ms compact= 0.9ms p2= 3.6ms total= 25.8ms | p2b=0.3%)
+  P_cut= 65536, P_priv= 512: 0.311 T ints/s/card  (scatter=  9.1ms sieve= 12.4ms compact= 0.9ms p2= 3.5ms total= 25.9ms | p2b=0.3%)
+  P_cut= 98304, P_priv= 256: 0.317 T ints/s/card  (scatter=  8.7ms sieve= 12.3ms compact= 0.9ms p2= 3.5ms total= 25.4ms | p2b=0.3%)
+  P_cut= 98304, P_priv= 512: 0.313 T ints/s/card  (scatter=  8.7ms sieve= 12.6ms compact= 0.9ms p2= 3.5ms total= 25.7ms | p2b=0.3%)
+  P_cut=131072, P_priv= 256: 0.314 T ints/s/card  (scatter=  8.4ms sieve= 12.9ms compact= 0.9ms p2= 3.5ms total= 25.7ms | p2b=0.3%)
+  P_cut=131072, P_priv= 512: 0.309 T ints/s/card  (scatter=  8.4ms sieve= 13.3ms compact= 0.9ms p2= 3.5ms total= 26.1ms | p2b=0.3%)
+  P_cut=196608, P_priv= 256: 0.310 T ints/s/card  (scatter=  8.0ms sieve= 13.6ms compact= 0.9ms p2= 3.5ms total= 26.0ms | p2b=0.3%)
+  P_cut=196608, P_priv= 512: 0.306 T ints/s/card  (scatter=  8.0ms sieve= 13.9ms compact= 0.9ms p2= 3.5ms total= 26.3ms | p2b=0.3%)
+
+--- P_med Sweep on GPU 0 at height 10^17 (P_cut=98304, P_priv=256) ---
+  P_med=  250000: 0.317 T ints/s/card  (scatter=  8.7ms sieve= 12.3ms compact= 0.9ms p2= 3.4ms total= 25.4ms)
+  P_med=  500000: 0.317 T ints/s/card  (scatter=  8.7ms sieve= 12.3ms compact= 0.9ms p2= 3.5ms total= 25.4ms)
+  P_med= 1000000: 0.314 T ints/s/card  (scatter=  8.9ms sieve= 12.3ms compact= 0.9ms p2= 3.5ms total= 25.7ms)
+Best params at 10^17: P_cut=98304, P_priv=256, P_med=500000 (0.317 T ints/s/card)
+
+[N_SEG = 4096 (8.05B ints/super-seg), P_cut=98304, P_priv=256, P_med=500000]
+  Height 10^13 : 0.392 T ints/s/card | scatter=  4.5ms sieve= 11.3ms compact= 1.2ms p2= 3.5ms | K=460 G=460
+  Height 10^15 : 0.365 T ints/s/card | scatter=  6.2ms sieve= 11.6ms compact= 1.0ms p2= 3.3ms | K=471 G=471
+  Height 10^16 : 0.335 T ints/s/card | scatter=  7.6ms sieve= 11.9ms compact= 1.0ms p2= 3.6ms | K=561 G=561
+  Height 10^17 : 0.316 T ints/s/card | scatter=  8.7ms sieve= 12.3ms compact= 0.9ms p2= 3.6ms | K=617 G=617
+  Height 5e17  : 0.303 T ints/s/card | scatter=  9.5ms sieve= 12.7ms compact= 0.9ms p2= 3.4ms | K=533 G=533
+  Height 10^18 : 0.293 T ints/s/card | scatter=  9.9ms sieve= 12.8ms compact= 0.9ms p2= 3.8ms | K=648 G=648
+
+[N_SEG = 8192 (16.10B ints/super-seg), P_cut=98304, P_priv=256, P_med=500000]
+  Height 10^13 : 0.406 T ints/s/card | scatter=  9.2ms sieve= 22.0ms compact= 2.3ms p2= 6.2ms | K=418 G=418
+  Height 10^15 : 0.372 T ints/s/card | scatter= 12.5ms sieve= 22.9ms compact= 2.0ms p2= 5.9ms | K=521 G=521
+  Height 10^16 : 0.350 T ints/s/card | scatter= 15.2ms sieve= 23.1ms compact= 1.9ms p2= 5.8ms | K=564 G=564
+  Height 10^17 : 0.329 T ints/s/card | scatter= 18.0ms sieve= 23.5ms compact= 1.8ms p2= 5.8ms | K=579 G=579
+  Height 5e17  : 0.312 T ints/s/card | scatter= 19.4ms sieve= 24.0ms compact= 1.7ms p2= 6.5ms | K=745 G=745
+  Height 10^18 : 0.303 T ints/s/card | scatter= 20.1ms sieve= 24.3ms compact= 1.7ms p2= 7.0ms | K=635 G=635
+
+--- Simultaneous 2-GPU Scaling Check at 10^17 & 10^18 (N_SEG=8192) ---
+  @10^17 2 GPUs aggregate: 0.650 T ints/s (0.325 T ints/s/card)
+    Projected 2-GPU wall-clock to 10^17: 42.7 hours (1.78 days)
+  @10^18 2 GPUs aggregate: 0.607 T ints/s (0.304 T ints/s/card)
+    Projected 2-GPU wall-clock to 10^18: 457.3 hours (19.06 days)
+
+=== ALL DONE ===
+Thu Dec 10 03:53:32 AM EST 2026

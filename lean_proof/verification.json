@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-12T05:10:32.074982+00:00",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "clean_build_command": "./verify.sh (capped to <=4 CPUs, LEAN_NUM_THREADS=4, -j1 -M4096 -t0)",
+  "clean_build_passed": true,
+  "build_warnings": 24,
+  "kernel_trust_level": 0,
+  "lean_modules": 58,
+  "public_theorem_declarations": 1237,
+  "kernel_dependency_declarations": 1237,
+  "all_dependencies_standard": true,
+  "whole_tree_lexical_scan_including_build_outputs_matches": [],
+  "original_production_source_changed": [],
+  "gpu_workloads_invoked": false,
+  "production_checkpoint_writes_performed": false,
+  "end_to_end_algorithm_theorem_kernel_checked": true,
+  "formal_model_verification_gate_passed": true,
+  "source_correspondence_method": "Manual source-to-model audit; no C++/CUDA parser or compiler correctness theorem.",
+  "checkpoint_provenance_policy": "Verified modeled host history beginning with an empty checkpoint."
+}

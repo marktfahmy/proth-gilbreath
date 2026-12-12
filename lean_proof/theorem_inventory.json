@@ -1,0 +1,6187 @@
+[
+  {
+    "module": "Gilbreath/AlgorithmAssembly.lean",
+    "line": 20,
+    "name": "Gilbreath.AlgorithmAssembly.successful_buffers_exact"
+  },
+  {
+    "module": "Gilbreath/AlgorithmAssembly.lean",
+    "line": 43,
+    "name": "Gilbreath.AlgorithmAssembly.modeled_execution_sound"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 23,
+    "name": "Gilbreath.AllocationBounds.coarse_geometry"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 27,
+    "name": "Gilbreath.AllocationBounds.generated_count"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 34,
+    "name": "Gilbreath.AllocationBounds.initial_flat_bound"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 39,
+    "name": "Gilbreath.AllocationBounds.resize_bound"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 44,
+    "name": "Gilbreath.AllocationBounds.repeated_resizes_bound"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 54,
+    "name": "Gilbreath.AllocationBounds.phase2_capacity_bound"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 65,
+    "name": "Gilbreath.AllocationBounds.phase2_resize_bound"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 71,
+    "name": "Gilbreath.AllocationBounds.phase2_slots_cover"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 80,
+    "name": "Gilbreath.AllocationBounds.phase2_word_exact"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 90,
+    "name": "Gilbreath.AllocationBounds.segmented_bytes"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 98,
+    "name": "Gilbreath.AllocationBounds.segmented_access"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 113,
+    "name": "Gilbreath.AllocationBounds.flat_access"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 118,
+    "name": "Gilbreath.AllocationBounds.coarse_bytes"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 125,
+    "name": "Gilbreath.AllocationBounds.small_arrays"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 131,
+    "name": "Gilbreath.AllocationBounds.prime_entries_bytes"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 133,
+    "name": "Gilbreath.AllocationBounds.grow_capacity_alignment"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 138,
+    "name": "Gilbreath.AllocationBounds.retry_capacity_alignment"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 151,
+    "name": "Gilbreath.AllocationBounds.retry_allocations"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 170,
+    "name": "Gilbreath.AllocationBounds.phase1_allocations"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 194,
+    "name": "Gilbreath.AllocationBounds.task_count_segments"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 218,
+    "name": "Gilbreath.AllocationBounds.host_task_allocations"
+  },
+  {
+    "module": "Gilbreath/AllocationBounds.lean",
+    "line": 227,
+    "name": "Gilbreath.AllocationBounds.supported_phase1_allocations"
+  },
+  {
+    "module": "Gilbreath/BaseInitialization.lean",
+    "line": 21,
+    "name": "Gilbreath.BaseInitialization.limitRoot_exact"
+  },
+  {
+    "module": "Gilbreath/BaseInitialization.lean",
+    "line": 24,
+    "name": "Gilbreath.BaseInitialization.correction_word_bounds"
+  },
+  {
+    "module": "Gilbreath/BaseInitialization.lean",
+    "line": 42,
+    "name": "Gilbreath.BaseInitialization.baseLimit_bounds"
+  },
+  {
+    "module": "Gilbreath/BaseInitialization.lean",
+    "line": 56,
+    "name": "Gilbreath.BaseInitialization.basePrimes_exact"
+  },
+  {
+    "module": "Gilbreath/BaseInitialization.lean",
+    "line": 68,
+    "name": "Gilbreath.BaseInitialization.guarded_base_coverage"
+  },
+  {
+    "module": "Gilbreath/BaseInitialization.lean",
+    "line": 84,
+    "name": "Gilbreath.BaseInitialization.guarded_prime_witness"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 10,
+    "name": "Gilbreath.BaseSieve.markSmall_exact"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 35,
+    "name": "Gilbreath.BaseSieve.initial_invariant"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 42,
+    "name": "Gilbreath.BaseSieve.small_factor_strict"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 46,
+    "name": "Gilbreath.BaseSieve.candidate_prime"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 71,
+    "name": "Gilbreath.BaseSieve.smallStep_invariant"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 119,
+    "name": "Gilbreath.BaseSieve.smallLoop_exact"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 140,
+    "name": "Gilbreath.BaseSieve.oddPrimeSpec_mem"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 174,
+    "name": "Gilbreath.BaseSieve.smallPrimes_mem"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 184,
+    "name": "Gilbreath.BaseSieve.smallPrimes_sorted"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 208,
+    "name": "Gilbreath.BaseSieve.takeWhile_square_mem"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 242,
+    "name": "Gilbreath.BaseSieve.chunk_base_complete"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 255,
+    "name": "Gilbreath.BaseSieve.sieveChunk_mem"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 298,
+    "name": "Gilbreath.BaseSieve.chunks_mem"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 328,
+    "name": "Gilbreath.BaseSieve.generate_mem"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 351,
+    "name": "Gilbreath.BaseSieve.extract_sorted"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 360,
+    "name": "Gilbreath.BaseSieve.chunks_sorted"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 380,
+    "name": "Gilbreath.BaseSieve.generate_sorted"
+  },
+  {
+    "module": "Gilbreath/BaseSieve.lean",
+    "line": 392,
+    "name": "Gilbreath.BaseSieve.generate_eq_primesBelow"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 43,
+    "name": "Gilbreath.Binary16.magnitude_table"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 49,
+    "name": "Gilbreath.Binary16.signed_table"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 55,
+    "name": "Gilbreath.Binary16.integer_roundtrip"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 59,
+    "name": "Gilbreath.Binary16.bit14_iff"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 63,
+    "name": "Gilbreath.Binary16.positive_zero"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 64,
+    "name": "Gilbreath.Binary16.negative_zero"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 67,
+    "name": "Gilbreath.Binary16.signed_difference_bounds"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 70,
+    "name": "Gilbreath.Binary16.encode_finite"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 82,
+    "name": "Gilbreath.Binary16.raw_bit14_exponent"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 90,
+    "name": "Gilbreath.Binary16.finite_raw_bit14_table"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 163,
+    "name": "Gilbreath.Binary16.finite_integer_lowbit_table"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 241,
+    "name": "Gilbreath.Binary16.natAbs_sub_nat"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 250,
+    "name": "Gilbreath.Binary16.signedRow_magnitude"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 260,
+    "name": "Gilbreath.Binary16.row_bounded"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 273,
+    "name": "Gilbreath.Binary16.signedRow_representable"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 299,
+    "name": "Gilbreath.Binary16.exact_scaled_table"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 303,
+    "name": "Gilbreath.Binary16.encoding_zero_error"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 312,
+    "name": "Gilbreath.Binary16.rne_preserves_exact"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 326,
+    "name": "Gilbreath.Binary16.rne_integer_exact"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 337,
+    "name": "Gilbreath.Binary16.natAbs_scaledValue"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 343,
+    "name": "Gilbreath.Binary16.encoding_is_rne"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 378,
+    "name": "Gilbreath.Binary16.rne_bounded_integer_exact"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 396,
+    "name": "Gilbreath.Binary16.rne_magnitude_subtraction"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 404,
+    "name": "Gilbreath.Binary16.rne_raw_screen"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 423,
+    "name": "Gilbreath.Binary16.signedRow_bounds"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 435,
+    "name": "Gilbreath.Binary16.rneTrace_exact"
+  },
+  {
+    "module": "Gilbreath/Binary16.lean",
+    "line": 453,
+    "name": "Gilbreath.Binary16.rneTrace_bit14"
+  },
+  {
+    "module": "Gilbreath/Binary64Root.lean",
+    "line": 19,
+    "name": "Gilbreath.Binary64Root.encodeBinade_exact"
+  },
+  {
+    "module": "Gilbreath/Binary64Root.lean",
+    "line": 50,
+    "name": "Gilbreath.Binary64Root.encodeInteger_exact"
+  },
+  {
+    "module": "Gilbreath/Binary64Root.lean",
+    "line": 61,
+    "name": "Gilbreath.Binary64Root.encodePower_exact"
+  },
+  {
+    "module": "Gilbreath/Binary64Root.lean",
+    "line": 86,
+    "name": "Gilbreath.Binary64Root.integer_conversion_exact"
+  },
+  {
+    "module": "Gilbreath/Binary64Root.lean",
+    "line": 101,
+    "name": "Gilbreath.Binary64Root.integer_conversion_upper"
+  },
+  {
+    "module": "Gilbreath/Binary64Root.lean",
+    "line": 109,
+    "name": "Gilbreath.Binary64Root.square_double"
+  },
+  {
+    "module": "Gilbreath/Binary64Root.lean",
+    "line": 113,
+    "name": "Gilbreath.Binary64Root.sqrt_rounding_upper"
+  },
+  {
+    "module": "Gilbreath/Binary64Root.lean",
+    "line": 126,
+    "name": "Gilbreath.Binary64Root.sqrt_conversion_upper"
+  },
+  {
+    "module": "Gilbreath/Binary64Root.lean",
+    "line": 142,
+    "name": "Gilbreath.Binary64Root.denominator_positive"
+  },
+  {
+    "module": "Gilbreath/Binary64Root.lean",
+    "line": 144,
+    "name": "Gilbreath.Binary64Root.sqrt_cast_bound"
+  },
+  {
+    "module": "Gilbreath/Binary64Root.lean",
+    "line": 150,
+    "name": "Gilbreath.Binary64Root.small_root_sufficient"
+  },
+  {
+    "module": "Gilbreath/CertificateAssembly.lean",
+    "line": 23,
+    "name": "Gilbreath.CertificateAssembly.matched_counts"
+  },
+  {
+    "module": "Gilbreath/CertificateAssembly.lean",
+    "line": 30,
+    "name": "Gilbreath.CertificateAssembly.matched_settlement"
+  },
+  {
+    "module": "Gilbreath/CertificateAssembly.lean",
+    "line": 53,
+    "name": "Gilbreath.CertificateAssembly.paired_counts"
+  },
+  {
+    "module": "Gilbreath/CertificateAssembly.lean",
+    "line": 63,
+    "name": "Gilbreath.CertificateAssembly.cpu_count_interval"
+  },
+  {
+    "module": "Gilbreath/CertificateAssembly.lean",
+    "line": 73,
+    "name": "Gilbreath.CertificateAssembly.accepted_execution_gilbreath"
+  },
+  {
+    "module": "Gilbreath/CertificateAssembly.lean",
+    "line": 111,
+    "name": "Gilbreath.CertificateAssembly.accepted_execution_prime_count"
+  },
+  {
+    "module": "Gilbreath/CheckpointHistory.lean",
+    "line": 22,
+    "name": "Gilbreath.CheckpointHistory.journal_records_produced"
+  },
+  {
+    "module": "Gilbreath/CheckpointHistory.lean",
+    "line": 51,
+    "name": "Gilbreath.CheckpointHistory.put_mem"
+  },
+  {
+    "module": "Gilbreath/CheckpointHistory.lean",
+    "line": 55,
+    "name": "Gilbreath.CheckpointHistory.load_origin"
+  },
+  {
+    "module": "Gilbreath/CheckpointHistory.lean",
+    "line": 72,
+    "name": "Gilbreath.CheckpointHistory.load_accepted"
+  },
+  {
+    "module": "Gilbreath/CheckpointHistory.lean",
+    "line": 89,
+    "name": "Gilbreath.CheckpointHistory.accepts_geometry"
+  },
+  {
+    "module": "Gilbreath/CheckpointHistory.lean",
+    "line": 104,
+    "name": "Gilbreath.CheckpointHistory.resumed_records_produced"
+  },
+  {
+    "module": "Gilbreath/CheckpointHistory.lean",
+    "line": 114,
+    "name": "Gilbreath.CheckpointHistory.history_preserves"
+  },
+  {
+    "module": "Gilbreath/CpuExecution.lean",
+    "line": 9,
+    "name": "Gilbreath.Cpu.signedDifference_eq"
+  },
+  {
+    "module": "Gilbreath/CpuExecution.lean",
+    "line": 24,
+    "name": "Gilbreath.Cpu.densePrefix_exact"
+  },
+  {
+    "module": "Gilbreath/CpuExecution.lean",
+    "line": 47,
+    "name": "Gilbreath.Cpu.firstColumnLoop_sound"
+  },
+  {
+    "module": "Gilbreath/CpuExecution.lean",
+    "line": 72,
+    "name": "Gilbreath.Cpu.verifyFirstColumn_sound"
+  },
+  {
+    "module": "Gilbreath/CpuExecution.lean",
+    "line": 78,
+    "name": "Gilbreath.Cpu.absDiff_bound"
+  },
+  {
+    "module": "Gilbreath/CpuExecution.lean",
+    "line": 81,
+    "name": "Gilbreath.Cpu.densePrefix_bound"
+  },
+  {
+    "module": "Gilbreath/CpuExecution.lean",
+    "line": 90,
+    "name": "Gilbreath.Cpu.signed_int64_safe"
+  },
+  {
+    "module": "Gilbreath/CpuExecution.lean",
+    "line": 102,
+    "name": "Gilbreath.Cpu.scanBinary_iff"
+  },
+  {
+    "module": "Gilbreath/CpuExecution.lean",
+    "line": 117,
+    "name": "Gilbreath.Cpu.settleLoop_sound"
+  },
+  {
+    "module": "Gilbreath/CpuExecution.lean",
+    "line": 164,
+    "name": "Gilbreath.Cpu.denseSettlement_sound"
+  },
+  {
+    "module": "Gilbreath/CpuInitialization.lean",
+    "line": 14,
+    "name": "Gilbreath.CpuInitialization.initialHalfGaps_length"
+  },
+  {
+    "module": "Gilbreath/CpuInitialization.lean",
+    "line": 17,
+    "name": "Gilbreath.CpuInitialization.initialHalfGaps_entry"
+  },
+  {
+    "module": "Gilbreath/CpuInitialization.lean",
+    "line": 23,
+    "name": "Gilbreath.CpuInitialization.source_initialHalfGaps_exact"
+  },
+  {
+    "module": "Gilbreath/CpuInitialization.lean",
+    "line": 37,
+    "name": "Gilbreath.CpuInitialization.settlement_of_agreement"
+  },
+  {
+    "module": "Gilbreath/CpuInitialization.lean",
+    "line": 52,
+    "name": "Gilbreath.CpuInitialization.initialSettlement_sound"
+  },
+  {
+    "module": "Gilbreath/CpuInitialization.lean",
+    "line": 61,
+    "name": "Gilbreath.CpuInitialization.prime_prefix_agreement"
+  },
+  {
+    "module": "Gilbreath/CpuInitialization.lean",
+    "line": 68,
+    "name": "Gilbreath.CpuInitialization.initialFirstCheck_global"
+  },
+  {
+    "module": "Gilbreath/CpuInterval.lean",
+    "line": 13,
+    "name": "Gilbreath.CpuInterval.oddLow_spec"
+  },
+  {
+    "module": "Gilbreath/CpuInterval.lean",
+    "line": 20,
+    "name": "Gilbreath.CpuInterval.oddHigh_spec"
+  },
+  {
+    "module": "Gilbreath/CpuInterval.lean",
+    "line": 26,
+    "name": "Gilbreath.CpuInterval.takeWhile_le_mem"
+  },
+  {
+    "module": "Gilbreath/CpuInterval.lean",
+    "line": 50,
+    "name": "Gilbreath.CpuInterval.generated_tail_mem"
+  },
+  {
+    "module": "Gilbreath/CpuInterval.lean",
+    "line": 64,
+    "name": "Gilbreath.CpuInterval.activePrimes_mem"
+  },
+  {
+    "module": "Gilbreath/CpuInterval.lean",
+    "line": 85,
+    "name": "Gilbreath.CpuInterval.oddOutput_mem"
+  },
+  {
+    "module": "Gilbreath/CpuInterval.lean",
+    "line": 118,
+    "name": "Gilbreath.CpuInterval.intervalOutput_mem"
+  },
+  {
+    "module": "Gilbreath/CpuInterval.lean",
+    "line": 178,
+    "name": "Gilbreath.CpuInterval.intervalOutput_sorted"
+  },
+  {
+    "module": "Gilbreath/CpuInterval.lean",
+    "line": 197,
+    "name": "Gilbreath.CpuInterval.intervalOutput_initial_exact"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 9,
+    "name": "Gilbreath.CpuSieve.firstMultiple_bounds"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 15,
+    "name": "Gilbreath.CpuSieve.firstMultiple_divisible"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 25,
+    "name": "Gilbreath.CpuSieve.firstMultiple_le"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 41,
+    "name": "Gilbreath.CpuSieve.oddStart_spec"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 61,
+    "name": "Gilbreath.CpuSieve.oddStart_le"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 78,
+    "name": "Gilbreath.CpuSieve.odd_multiples_difference"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 93,
+    "name": "Gilbreath.CpuSieve.oddStart_enumeration"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 115,
+    "name": "Gilbreath.CpuSieve.markLoop_exact"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 151,
+    "name": "Gilbreath.CpuSieve.markLoop_full"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 168,
+    "name": "Gilbreath.CpuSieve.markPrime_exact"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 198,
+    "name": "Gilbreath.CpuSieve.markPrimes_exact"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 214,
+    "name": "Gilbreath.CpuSieve.marked_iff_composite"
+  },
+  {
+    "module": "Gilbreath/CpuSieve.lean",
+    "line": 240,
+    "name": "Gilbreath.CpuSieve.extract_exact"
+  },
+  {
+    "module": "Gilbreath/DiagnosticFields.lean",
+    "line": 84,
+    "name": "Gilbreath.DiagnosticFields.pass2BCoreG_empty"
+  },
+  {
+    "module": "Gilbreath/DiagnosticFields.lean",
+    "line": 88,
+    "name": "Gilbreath.DiagnosticFields.pass2BCoreG_seeded_return"
+  },
+  {
+    "module": "Gilbreath/DiagnosticFields.lean",
+    "line": 96,
+    "name": "Gilbreath.DiagnosticFields.cpuTrack_current"
+  },
+  {
+    "module": "Gilbreath/DiagnosticFields.lean",
+    "line": 108,
+    "name": "Gilbreath.DiagnosticFields.cpuTrack_last_bound"
+  },
+  {
+    "module": "Gilbreath/DiagnosticFields.lean",
+    "line": 119,
+    "name": "Gilbreath.DiagnosticFields.cpuTrack_last_update"
+  },
+  {
+    "module": "Gilbreath/DiagnosticFields.lean",
+    "line": 131,
+    "name": "Gilbreath.DiagnosticFields.fastCoreG_permutation"
+  },
+  {
+    "module": "Gilbreath/EndToEnd.lean",
+    "line": 27,
+    "name": "Gilbreath.gilbreath_algorithm_sound"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 24,
+    "name": "Gilbreath.Extraction.lastAfter_append"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 30,
+    "name": "Gilbreath.Extraction.gapsFrom_append"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 45,
+    "name": "Gilbreath.Extraction.extractChunks_exact"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 51,
+    "name": "Gilbreath.Extraction.empty_chunk_skipped"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 61,
+    "name": "Gilbreath.Extraction.nextFirst_flatten"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 67,
+    "name": "Gilbreath.Extraction.predecessor_split"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 73,
+    "name": "Gilbreath.Extraction.lastAfter_nonempty"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 85,
+    "name": "Gilbreath.Extraction.storedChunks_exact"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 103,
+    "name": "Gilbreath.Extraction.compactSegments_exact"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 111,
+    "name": "Gilbreath.Extraction.source_slot"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 115,
+    "name": "Gilbreath.Extraction.gapsFrom_length"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 122,
+    "name": "Gilbreath.Extraction.halfGaps_length"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 129,
+    "name": "Gilbreath.Extraction.coreGapCount_with_halo"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 133,
+    "name": "Gilbreath.Extraction.coreGapCount_without_halo"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 142,
+    "name": "Gilbreath.Extraction.narrowing_exact"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 162,
+    "name": "Gilbreath.Extraction.overflow_false_iff"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 168,
+    "name": "Gilbreath.Extraction.emitted_bounds"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 186,
+    "name": "Gilbreath.Extraction.flatten_length"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 192,
+    "name": "Gilbreath.Extraction.primeOffset_exact"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 198,
+    "name": "Gilbreath.Extraction.prefix_slot_start"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 203,
+    "name": "Gilbreath.Extraction.empty_metadata_no_slots"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 210,
+    "name": "Gilbreath.Extraction.segment_capacity"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 213,
+    "name": "Gilbreath.Extraction.stored_output_bounds"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 219,
+    "name": "Gilbreath.Extraction.lastAfter_some"
+  },
+  {
+    "module": "Gilbreath/Extraction.lean",
+    "line": 226,
+    "name": "Gilbreath.Extraction.core_prefix_exact"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 11,
+    "name": "Gilbreath.Extraction.dot_add"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 26,
+    "name": "Gilbreath.Extraction.linear_step"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 35,
+    "name": "Gilbreath.Extraction.linear_run"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 44,
+    "name": "Gilbreath.Extraction.dot_zero_of"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 50,
+    "name": "Gilbreath.Extraction.dot_delta"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 66,
+    "name": "Gilbreath.Extraction.warp_coefficients"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 69,
+    "name": "Gilbreath.Extraction.totals_coefficients"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 72,
+    "name": "Gilbreath.Extraction.dot_congr"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 82,
+    "name": "Gilbreath.Extraction.warp_scan_exact"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 90,
+    "name": "Gilbreath.Extraction.totals_scan_exact"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 102,
+    "name": "Gilbreath.Extraction.dot_ones"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 107,
+    "name": "Gilbreath.Extraction.dot_prefix"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 124,
+    "name": "Gilbreath.Extraction.inclusive_prefix"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 129,
+    "name": "Gilbreath.Extraction.prefix_add"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 148,
+    "name": "Gilbreath.Extraction.warpTotal_exact"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 152,
+    "name": "Gilbreath.Extraction.warp_totals_prefix"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 160,
+    "name": "Gilbreath.Extraction.sourceOffset_exact"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 177,
+    "name": "Gilbreath.Extraction.prefixSum_primeOffset"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 189,
+    "name": "Gilbreath.Extraction.sourceOffset_list"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 203,
+    "name": "Gilbreath.Extraction.bitPositions_zero"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 208,
+    "name": "Gilbreath.Extraction.eraseLeast_div"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 211,
+    "name": "Gilbreath.Extraction.eraseLeast_even"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 217,
+    "name": "Gilbreath.Extraction.eraseLeast_odd"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 220,
+    "name": "Gilbreath.Extraction.eraseLeast_mod"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 227,
+    "name": "Gilbreath.Extraction.bitPositions_erase"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 239,
+    "name": "Gilbreath.Extraction.bitPositions_mem"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 250,
+    "name": "Gilbreath.Extraction.bitPositions_sorted"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 265,
+    "name": "Gilbreath.Extraction.bitPositions_length_bound"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 270,
+    "name": "Gilbreath.Extraction.bitPositions_empty"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 295,
+    "name": "Gilbreath.Extraction.ffsLoop_exact"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 316,
+    "name": "Gilbreath.Extraction.source_word_exact"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 328,
+    "name": "Gilbreath.Extraction.prefix_succ_shift"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 334,
+    "name": "Gilbreath.Extraction.bitPositions_length"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 345,
+    "name": "Gilbreath.Extraction.cpopRec_prefix"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 351,
+    "name": "Gilbreath.Extraction.source_word_popcount"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 358,
+    "name": "Gilbreath.Extraction.ffs32_least"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 392,
+    "name": "Gilbreath.Extraction.source_erase_bitvec"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 408,
+    "name": "Gilbreath.Extraction.wordInteger_order"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 411,
+    "name": "Gilbreath.Extraction.wordInteger_bounds"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 417,
+    "name": "Gilbreath.Extraction.wordPrimes_count"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 421,
+    "name": "Gilbreath.Extraction.wordPrimes_ordered"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 433,
+    "name": "Gilbreath.Extraction.wordPrimes_mem"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 446,
+    "name": "Gilbreath.Extraction.prefix_range_sum"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 452,
+    "name": "Gilbreath.Extraction.threadPrimes_count"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 457,
+    "name": "Gilbreath.Extraction.prefix_bound"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 467,
+    "name": "Gilbreath.Extraction.threadPrimes_capacity"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 472,
+    "name": "Gilbreath.Extraction.sourceOffset_u32"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 480,
+    "name": "Gilbreath.Extraction.wordPrimes_bounds"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 488,
+    "name": "Gilbreath.Extraction.threadPrimes_ordered"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 500,
+    "name": "Gilbreath.Extraction.segment_total_exact"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 505,
+    "name": "Gilbreath.Extraction.prefix_congr"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 512,
+    "name": "Gilbreath.Extraction.source_thread_placement"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 535,
+    "name": "Gilbreath.Extraction.sourceSegmentGaps_exact"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 539,
+    "name": "Gilbreath.Extraction.threadPrimes_bounds"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 546,
+    "name": "Gilbreath.Extraction.sourceSegmentLists_ordered"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 563,
+    "name": "Gilbreath.Extraction.shuffleRun_bound"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 583,
+    "name": "Gilbreath.Extraction.warp_rounds_u32"
+  },
+  {
+    "module": "Gilbreath/ExtractionBits.lean",
+    "line": 594,
+    "name": "Gilbreath.Extraction.totals_rounds_u32"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 15,
+    "name": "Gilbreath.FinalCoverage.zero_blocks"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 17,
+    "name": "Gilbreath.FinalCoverage.positive_blocks"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 21,
+    "name": "Gilbreath.FinalCoverage.small_last_start"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 25,
+    "name": "Gilbreath.FinalCoverage.large_final_suffix"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 30,
+    "name": "Gilbreath.FinalCoverage.last_input_covers_suffix"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 38,
+    "name": "Gilbreath.FinalCoverage.final_384_must_queue"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 44,
+    "name": "Gilbreath.FinalCoverage.final_256_skip_is_exact_suffix"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 50,
+    "name": "Gilbreath.FinalCoverage.final_256_skip_iff"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 65,
+    "name": "Gilbreath.FinalCoverage.small_final_must_queue"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 72,
+    "name": "Gilbreath.FinalCoverage.block_or_final_suffix"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 85,
+    "name": "Gilbreath.FinalCoverage.skipped_final_binary"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 105,
+    "name": "Gilbreath.FinalCoverage.final_suffix_lift"
+  },
+  {
+    "module": "Gilbreath/FinalCoverage.lean",
+    "line": 119,
+    "name": "Gilbreath.FinalCoverage.final_domain_covered"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 11,
+    "name": "Gilbreath.FineScatterExecution.blocks_flatten"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 34,
+    "name": "Gilbreath.FineScatterExecution.flatMap_append_perm"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 48,
+    "name": "Gilbreath.FineScatterExecution.tail_indices"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 75,
+    "name": "Gilbreath.FineScatterExecution.threadPrograms_exact"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 107,
+    "name": "Gilbreath.FineScatterExecution.flatten_map_perm"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 116,
+    "name": "Gilbreath.FineScatterExecution.roundIndices_exact"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 144,
+    "name": "Gilbreath.FineScatterExecution.indexPrograms_exact"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 168,
+    "name": "Gilbreath.FineScatterExecution.literalRound_exact"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 179,
+    "name": "Gilbreath.FineScatterExecution.sourceRoundPrograms_exact"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 205,
+    "name": "Gilbreath.FineScatterExecution.sourceIndexPrograms_exact"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 229,
+    "name": "Gilbreath.FineScatterExecution.range_lookup"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 237,
+    "name": "Gilbreath.FineScatterExecution.programs_exact"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 250,
+    "name": "Gilbreath.FineScatterExecution.completed_output_transport"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 261,
+    "name": "Gilbreath.FineScatterExecution.round_alignment"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 280,
+    "name": "Gilbreath.FineScatterExecution.fixedOutput_exact"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 294,
+    "name": "Gilbreath.FineScatterExecution.fixedOutput_projection"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 303,
+    "name": "Gilbreath.FineScatterExecution.completed_shared_projection"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 314,
+    "name": "Gilbreath.FineScatterExecution.programsBuckets_exact"
+  },
+  {
+    "module": "Gilbreath/FineScatterExecution.lean",
+    "line": 322,
+    "name": "Gilbreath.FineScatterExecution.completed_shared_buckets_projection"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 53,
+    "name": "Gilbreath.GapDigest.buffer_word_bound"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 57,
+    "name": "Gilbreath.GapDigest.vector_indices"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 60,
+    "name": "Gilbreath.GapDigest.scalar_tail"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 64,
+    "name": "Gilbreath.GapDigest.vectorLoop_stable"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 78,
+    "name": "Gilbreath.GapDigest.vectorLoop_default_sufficient"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 88,
+    "name": "Gilbreath.GapDigest.leaderIndices_permutation"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 93,
+    "name": "Gilbreath.GapDigest.warpReduce_sum"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 101,
+    "name": "Gilbreath.GapDigest.warpReduce_outside_independent"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 109,
+    "name": "Gilbreath.GapDigest.wrapping_sum_permutation"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 116,
+    "name": "Gilbreath.GapDigest.warpReduce_ordered"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 122,
+    "name": "Gilbreath.GapDigest.kernel_atomic_order"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 132,
+    "name": "Gilbreath.GapDigest.vectorCursor_terminal"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 142,
+    "name": "Gilbreath.GapDigest.vectorLoop_default_exhausts_guard"
+  },
+  {
+    "module": "Gilbreath/GapDigest.lean",
+    "line": 148,
+    "name": "Gilbreath.GapDigest.warpAccumulator_lanes"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 18,
+    "name": "Gilbreath.GpuSieveExecution.entry_value"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 98,
+    "name": "Gilbreath.GpuSieveExecution.tier1aProgram_complete"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 117,
+    "name": "Gilbreath.GpuSieveExecution.tier1bProgram_complete"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 122,
+    "name": "Gilbreath.GpuSieveExecution.tier3Program_complete"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 133,
+    "name": "Gilbreath.GpuSieveExecution.largeEntries_mem"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 142,
+    "name": "Gilbreath.GpuSieveExecution.largeEntries_valid"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 152,
+    "name": "Gilbreath.GpuSieveExecution.emittedHits_products"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 227,
+    "name": "Gilbreath.GpuSieveExecution.candidate_bounds"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 234,
+    "name": "Gilbreath.GpuSieveExecution.candidate_eligible"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 241,
+    "name": "Gilbreath.GpuSieveExecution.candidate_decode"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 247,
+    "name": "Gilbreath.GpuSieveExecution.relative_trace_mem"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 262,
+    "name": "Gilbreath.GpuSieveExecution.markedMemory_exact"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 284,
+    "name": "Gilbreath.GpuSieveExecution.markedMemory_prime"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 330,
+    "name": "Gilbreath.GpuSieveExecution.clipThreads_false"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 345,
+    "name": "Gilbreath.GpuSieveExecution.clippedMemory_false"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 353,
+    "name": "Gilbreath.GpuSieveExecution.clippedMemory_prime"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 370,
+    "name": "Gilbreath.GpuSieveExecution.flatten_std"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 375,
+    "name": "Gilbreath.GpuSieveExecution.sourceSegment_mem"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 385,
+    "name": "Gilbreath.GpuSieveExecution.extraction_location"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 392,
+    "name": "Gilbreath.GpuSieveExecution.extraction_candidate"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 402,
+    "name": "Gilbreath.GpuSieveExecution.sourceSegment_mem_prime"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 459,
+    "name": "Gilbreath.GpuSieveExecution.primeInterval_ordered"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 469,
+    "name": "Gilbreath.GpuSieveExecution.sourceSegment_eq_primeInterval"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 500,
+    "name": "Gilbreath.GpuSieveExecution.sourceSegment_production"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 515,
+    "name": "Gilbreath.GpuSieveExecution.production_tier1a_nonempty"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 533,
+    "name": "Gilbreath.GpuSieveExecution.interleaves_empty_prefix"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 540,
+    "name": "Gilbreath.GpuSieveExecution.interleaves_first_queue"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 546,
+    "name": "Gilbreath.GpuSieveExecution.serial_interleaving"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 558,
+    "name": "Gilbreath.GpuSieveExecution.serialConfig_valid"
+  },
+  {
+    "module": "Gilbreath/GpuSieveExecution.lean",
+    "line": 566,
+    "name": "Gilbreath.GpuSieveExecution.generated_sourceSegment_production"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 15,
+    "name": "Gilbreath.HostCounter.exitBit_le"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 17,
+    "name": "Gilbreath.HostCounter.exitedCount_le"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 22,
+    "name": "Gilbreath.HostCounter.count_update_outside"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 30,
+    "name": "Gilbreath.HostCounter.count_update_inside"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 47,
+    "name": "Gilbreath.HostCounter.tasks_length_bound"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 64,
+    "name": "Gilbreath.HostCounter.start_invariant"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 71,
+    "name": "Gilbreath.HostCounter.claim_invariant"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 98,
+    "name": "Gilbreath.HostCounter.commit_invariant"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 110,
+    "name": "Gilbreath.HostCounter.step_invariant"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 130,
+    "name": "Gilbreath.HostCounter.reachable_invariant"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 135,
+    "name": "Gilbreath.HostCounter.reachable_cursor_bound"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 143,
+    "name": "Gilbreath.HostCounter.reachable_cursor_u64"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 153,
+    "name": "Gilbreath.HostCounter.reachable_cursor_numeric"
+  },
+  {
+    "module": "Gilbreath/HostCounter.lean",
+    "line": 166,
+    "name": "Gilbreath.HostCounter.reachable_atomicNext64_exact"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 28,
+    "name": "Gilbreath.HostCoverage.ceil_bounds"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 39,
+    "name": "Gilbreath.HostCoverage.task_progress"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 50,
+    "name": "Gilbreath.HostCoverage.task_core_endpoint"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 61,
+    "name": "Gilbreath.HostCoverage.task_shape"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 78,
+    "name": "Gilbreath.HostCoverage.task_halo_endpoint"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 97,
+    "name": "Gilbreath.HostCoverage.tasks_done"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 101,
+    "name": "Gilbreath.HostCoverage.tasks_step"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 111,
+    "name": "Gilbreath.HostCoverage.primeInterval_empty"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 114,
+    "name": "Gilbreath.HostCoverage.primeInterval_split"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 122,
+    "name": "Gilbreath.HostCoverage.primeInterval_zero"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 135,
+    "name": "Gilbreath.HostCoverage.task_cores_exact"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 155,
+    "name": "Gilbreath.HostCoverage.primeInterval_mem"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 165,
+    "name": "Gilbreath.HostCoverage.cpu_and_task_cores"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 177,
+    "name": "Gilbreath.HostCoverage.sumCoreCounts_exact"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 183,
+    "name": "Gilbreath.HostCoverage.source_prime_count_exact"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 188,
+    "name": "Gilbreath.HostCoverage.task_head"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 202,
+    "name": "Gilbreath.HostCoverage.tasks_adjacent"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 227,
+    "name": "Gilbreath.HostCoverage.overlap_exact"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 234,
+    "name": "Gilbreath.HostCoverage.task_integer_coverage"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 250,
+    "name": "Gilbreath.HostCoverage.endpoints_order"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 255,
+    "name": "Gilbreath.HostCoverage.window_decomposition"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 259,
+    "name": "Gilbreath.HostCoverage.primeInterval_global_decomposition"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 263,
+    "name": "Gilbreath.HostCoverage.interval_global_index"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 275,
+    "name": "Gilbreath.HostCoverage.interval_global_halfGap"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 286,
+    "name": "Gilbreath.HostCoverage.interval_count"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 292,
+    "name": "Gilbreath.HostCoverage.halfGap_offset_increment"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 300,
+    "name": "Gilbreath.HostCoverage.halo_dependency_extent"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 308,
+    "name": "Gilbreath.HostCoverage.cpu_halo_dependency_extent"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 313,
+    "name": "Gilbreath.HostCoverage.window_pair_agreement"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 325,
+    "name": "Gilbreath.HostCoverage.primeCount_mono"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 331,
+    "name": "Gilbreath.HostCoverage.task_index_coverage"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 360,
+    "name": "Gilbreath.HostCoverage.tasks_member_start"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 381,
+    "name": "Gilbreath.HostCoverage.global_halfGap_coverage"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 406,
+    "name": "Gilbreath.HostCoverage.source_halo_flag"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 415,
+    "name": "Gilbreath.HostCoverage.source_core_gap_count"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 429,
+    "name": "Gilbreath.HostCoverage.task_total_segments_bound"
+  },
+  {
+    "module": "Gilbreath/HostCoverage.lean",
+    "line": 434,
+    "name": "Gilbreath.HostCoverage.final_overshoot_bound"
+  },
+  {
+    "module": "Gilbreath/HostHistory.lean",
+    "line": 137,
+    "name": "Gilbreath.HostHistory.findRecord_mem"
+  },
+  {
+    "module": "Gilbreath/HostHistory.lean",
+    "line": 140,
+    "name": "Gilbreath.HostHistory.advance_good"
+  },
+  {
+    "module": "Gilbreath/HostHistory.lean",
+    "line": 162,
+    "name": "Gilbreath.HostHistory.assembleStart_good"
+  },
+  {
+    "module": "Gilbreath/HostHistory.lean",
+    "line": 167,
+    "name": "Gilbreath.HostHistory.applyAdvanced_good"
+  },
+  {
+    "module": "Gilbreath/HostHistory.lean",
+    "line": 172,
+    "name": "Gilbreath.HostHistory.startSession_good"
+  },
+  {
+    "module": "Gilbreath/HostHistory.lean",
+    "line": 181,
+    "name": "Gilbreath.HostHistory.claim_good"
+  },
+  {
+    "module": "Gilbreath/HostHistory.lean",
+    "line": 186,
+    "name": "Gilbreath.HostHistory.commit_good"
+  },
+  {
+    "module": "Gilbreath/HostHistory.lean",
+    "line": 196,
+    "name": "Gilbreath.HostHistory.invariant_step"
+  },
+  {
+    "module": "Gilbreath/HostHistory.lean",
+    "line": 220,
+    "name": "Gilbreath.HostHistory.reachable_invariant"
+  },
+  {
+    "module": "Gilbreath/HostHistory.lean",
+    "line": 232,
+    "name": "Gilbreath.HostHistory.completed_outputs"
+  },
+  {
+    "module": "Gilbreath/ImplementationSafety.lean",
+    "line": 18,
+    "name": "Gilbreath.ImplementationSafety.physical_safe"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 20,
+    "name": "Gilbreath.InitialGapBounds.trialCheck_sound"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 42,
+    "name": "Gilbreath.InitialGapBounds.anchor_certificate"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 46,
+    "name": "Gilbreath.InitialGapBounds.anchor_prime"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 50,
+    "name": "Gilbreath.InitialGapBounds.anchor_interval"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 59,
+    "name": "Gilbreath.InitialGapBounds.consecutive_gap_bound"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 81,
+    "name": "Gilbreath.InitialGapBounds.prefix_pair_consecutive"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 104,
+    "name": "Gilbreath.InitialGapBounds.prefix_index_mem"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 109,
+    "name": "Gilbreath.InitialGapBounds.prefix_gap_bound"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 116,
+    "name": "Gilbreath.InitialGapBounds.prefix_halfGap_u16"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 126,
+    "name": "Gilbreath.InitialGapBounds.odd_prefix_pair_even"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 134,
+    "name": "Gilbreath.InitialGapBounds.initial_halfGap_exact"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 145,
+    "name": "Gilbreath.InitialGapBounds.sourceHalfGap_exact"
+  },
+  {
+    "module": "Gilbreath/InitialGapBounds.lean",
+    "line": 156,
+    "name": "Gilbreath.InitialGapBounds.source_initial_cast_exact"
+  },
+  {
+    "module": "Gilbreath/InitialProgram.lean",
+    "line": 45,
+    "name": "Gilbreath.InitialProgram.primes_exact"
+  },
+  {
+    "module": "Gilbreath/InitialProgram.lean",
+    "line": 66,
+    "name": "Gilbreath.InitialProgram.prefix_count"
+  },
+  {
+    "module": "Gilbreath/InitialProgram.lean",
+    "line": 93,
+    "name": "Gilbreath.InitialProgram.coreCount_exact"
+  },
+  {
+    "module": "Gilbreath/InitialProgram.lean",
+    "line": 99,
+    "name": "Gilbreath.InitialProgram.length_count"
+  },
+  {
+    "module": "Gilbreath/InitialProgram.lean",
+    "line": 101,
+    "name": "Gilbreath.InitialProgram.executes_counts"
+  },
+  {
+    "module": "Gilbreath/InitialProgram.lean",
+    "line": 109,
+    "name": "Gilbreath.InitialProgram.executes_firstColumn"
+  },
+  {
+    "module": "Gilbreath/InitialProgram.lean",
+    "line": 117,
+    "name": "Gilbreath.InitialProgram.executes_settlement"
+  },
+  {
+    "module": "Gilbreath/MainTheorem.lean",
+    "line": 12,
+    "name": "Gilbreath.gilbreath_of_local_settlement"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 19,
+    "name": "Gilbreath.ModeledProgram.insertHit_comm"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 30,
+    "name": "Gilbreath.ModeledProgram.writeHits_perm_memory"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 51,
+    "name": "Gilbreath.ModeledProgram.extractTransported_eq"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 67,
+    "name": "Gilbreath.ModeledProgram.assemblePhase1_eq"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 79,
+    "name": "Gilbreath.ModeledProgram.runWithPhase1_eq"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 85,
+    "name": "Gilbreath.ModeledProgram.flatMap_perm_congr"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 96,
+    "name": "Gilbreath.ModeledProgram.canonicalLocal_cutoff"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 101,
+    "name": "Gilbreath.ModeledProgram.bucketLocal_canonical"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 197,
+    "name": "Gilbreath.ModeledProgram.derived_inputs"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 215,
+    "name": "Gilbreath.ModeledProgram.activePrimes_valid"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 229,
+    "name": "Gilbreath.ModeledProgram.productionEntries_valid"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 237,
+    "name": "Gilbreath.ModeledProgram.production_bucketLocal"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 273,
+    "name": "Gilbreath.ModeledProgram.completed_source_projection"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 306,
+    "name": "Gilbreath.ModeledProgram.derived_queue"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 314,
+    "name": "Gilbreath.ModeledProgram.effectiveS0_supported"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 323,
+    "name": "Gilbreath.ModeledProgram.word_zero"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 327,
+    "name": "Gilbreath.ModeledProgram.project_recordSemantics"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 437,
+    "name": "Gilbreath.ModeledProgram.transportedBuckets_canonical"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 485,
+    "name": "Gilbreath.ModeledProgram.physicalChunks_eq"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 501,
+    "name": "Gilbreath.ModeledProgram.physicalPhase1_eq"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 516,
+    "name": "Gilbreath.ModeledProgram.physicalQueue_eq"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 529,
+    "name": "Gilbreath.ModeledProgram.physical_completed_queue"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 541,
+    "name": "Gilbreath.ModeledProgram.physicalSuper_eq"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 563,
+    "name": "Gilbreath.ModeledProgram.emit_recordSemantics"
+  },
+  {
+    "module": "Gilbreath/ModeledProgram.lean",
+    "line": 573,
+    "name": "Gilbreath.ModeledProgram.emit_matches"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 48,
+    "name": "Gilbreath.Phase1Host.checkedLink_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 61,
+    "name": "Gilbreath.Phase1Host.checkedFrom_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 83,
+    "name": "Gilbreath.Phase1Host.overflow_append"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 89,
+    "name": "Gilbreath.Phase1Host.overflow_predecessor"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 95,
+    "name": "Gilbreath.Phase1Host.chunkFlags_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 107,
+    "name": "Gilbreath.Phase1Host.checkedStored_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 173,
+    "name": "Gilbreath.Phase1Host.filter_le_primesBelow"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 187,
+    "name": "Gilbreath.Phase1Host.activeBase_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 191,
+    "name": "Gilbreath.Phase1Host.activeRoot_coverage"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 196,
+    "name": "Gilbreath.Phase1Host.activeRoot_max"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 204,
+    "name": "Gilbreath.Phase1Host.preparedConfig_schedule"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 207,
+    "name": "Gilbreath.Phase1Host.preparedConfig_success"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 213,
+    "name": "Gilbreath.Phase1Host.preparedConfig_geometry"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 216,
+    "name": "Gilbreath.Phase1Host.segment_input_root"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 219,
+    "name": "Gilbreath.Phase1Host.segment_endpoint"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 232,
+    "name": "Gilbreath.Phase1Host.intervalSegments_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 280,
+    "name": "Gilbreath.Phase1Host.segment_geometry"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 291,
+    "name": "Gilbreath.Phase1Host.rawSegments_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 321,
+    "name": "Gilbreath.Phase1Host.runPhase1_primes"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 336,
+    "name": "Gilbreath.Phase1Host.runPhase1_flatGaps"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 342,
+    "name": "Gilbreath.Phase1Host.runPhase1_cast_bounds"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 350,
+    "name": "Gilbreath.Phase1Host.flatten_append"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 355,
+    "name": "Gilbreath.Phase1Host.scanCounts_values"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 374,
+    "name": "Gilbreath.Phase1Host.scanCounts_offset"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 393,
+    "name": "Gilbreath.Phase1Host.maximumCount_member"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 401,
+    "name": "Gilbreath.Phase1Host.runPhase1_gap_capacity"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 408,
+    "name": "Gilbreath.Phase1Host.runPhase1_metadata"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 418,
+    "name": "Gilbreath.Phase1Host.runPhase1_offsets"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 427,
+    "name": "Gilbreath.Phase1Host.intervalSegments_take"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 432,
+    "name": "Gilbreath.Phase1Host.intervalSegments_drop"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 453,
+    "name": "Gilbreath.Phase1Host.runPhase1_segments"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 458,
+    "name": "Gilbreath.Phase1Host.prefix_geometry"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 468,
+    "name": "Gilbreath.Phase1Host.runPhase1_core_count"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 477,
+    "name": "Gilbreath.Phase1Host.runPhase1_halo_count"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 496,
+    "name": "Gilbreath.Phase1Host.runPhase1_counts_sum"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 508,
+    "name": "Gilbreath.Phase1Host.runPhase1_core_gap_count"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 516,
+    "name": "Gilbreath.Phase1Host.takeWhile_sorted_filter"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 532,
+    "name": "Gilbreath.Phase1Host.primesBelow_prefix3"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 548,
+    "name": "Gilbreath.Phase1Host.activePrimeEnd_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 566,
+    "name": "Gilbreath.Phase1Host.active_entry_prefix"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 579,
+    "name": "Gilbreath.Phase1Host.contiguous_tier_partition"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 604,
+    "name": "Gilbreath.Phase1Host.sourceSegment_count_bound"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 615,
+    "name": "Gilbreath.Phase1Host.maximumCount_bound"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 624,
+    "name": "Gilbreath.Phase1Host.runPhase1_maximum_count"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 633,
+    "name": "Gilbreath.Phase1Host.gap_retry_u32"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 646,
+    "name": "Gilbreath.Phase1Host.runPhase1_gap_capacity_u32"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 650,
+    "name": "Gilbreath.Phase1Host.reservation_emission_count"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 657,
+    "name": "Gilbreath.Phase1Host.source_bucket_count"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 708,
+    "name": "Gilbreath.Phase1Host.bucket_retry_u32"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 721,
+    "name": "Gilbreath.Phase1Host.preparedConfig_u32"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 732,
+    "name": "Gilbreath.Phase1Host.sum_constant"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 737,
+    "name": "Gilbreath.Phase1Host.rawSegments_total_count"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 748,
+    "name": "Gilbreath.Phase1Host.runPhase1_total_u64"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 760,
+    "name": "Gilbreath.Phase1Host.runPhase1_runtime_u32"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 783,
+    "name": "Gilbreath.Phase1Host.cutoff_prefix"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 790,
+    "name": "Gilbreath.Phase1Host.clippedCutoff_prefix"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 803,
+    "name": "Gilbreath.Phase1Host.activeRoot_ge5"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 811,
+    "name": "Gilbreath.Phase1Host.runPhase1_active_entries"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 823,
+    "name": "Gilbreath.Phase1Host.runPhase1_success"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 839,
+    "name": "Gilbreath.Phase1Host.runPhase1_input_bound"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 852,
+    "name": "Gilbreath.Phase1Host.coarse_retry_u32"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 866,
+    "name": "Gilbreath.Phase1Host.ensureFlatCapacity_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 870,
+    "name": "Gilbreath.Phase1Host.ensureFlatCapacity_u64"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 877,
+    "name": "Gilbreath.Phase1Host.checkedFrom_cast_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 888,
+    "name": "Gilbreath.Phase1Host.preparedConfig_id_of_capacity"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 901,
+    "name": "Gilbreath.Phase1Host.commonBucketConfig_capacity"
+  },
+  {
+    "module": "Gilbreath/Phase1Host.lean",
+    "line": 908,
+    "name": "Gilbreath.Phase1Host.commonBucketConfig_success"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 10,
+    "name": "Gilbreath.Phase1.byteWord_slice"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 15,
+    "name": "Gilbreath.Phase1.byteWord_bound"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 18,
+    "name": "Gilbreath.Phase1.byteWord_no_padding"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 22,
+    "name": "Gilbreath.Phase1.byteWord_injective_words"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 27,
+    "name": "Gilbreath.Phase1.hitWord_byte"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 32,
+    "name": "Gilbreath.Phase1.hitWord_bound"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 35,
+    "name": "Gilbreath.Phase1.hit_encoding"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 38,
+    "name": "Gilbreath.Phase1.slice_disjoint"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 47,
+    "name": "Gilbreath.Phase1.cyclic_split_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 51,
+    "name": "Gilbreath.Phase1.cyclic_split_disjoint"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 54,
+    "name": "Gilbreath.Phase1.wheel_step_u32"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 62,
+    "name": "Gilbreath.Phase1.init_num_u64"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 65,
+    "name": "Gilbreath.Phase1.gap_half_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 70,
+    "name": "Gilbreath.Phase1.period_jump"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 76,
+    "name": "Gilbreath.Phase1.presieve_mod_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 80,
+    "name": "Gilbreath.Phase1.presieve_divisibility"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 88,
+    "name": "Gilbreath.Phase1.presieve_group_periods"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 92,
+    "name": "Gilbreath.Phase1.presieve_advance"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 102,
+    "name": "Gilbreath.Phase1.withinWord_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 106,
+    "name": "Gilbreath.Phase1.padded_address_injective"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 114,
+    "name": "Gilbreath.Phase1.padded_word_surjective"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 125,
+    "name": "Gilbreath.Phase1.periodQuotient_exact"
+  },
+  {
+    "module": "Gilbreath/Phase1Sieve.lean",
+    "line": 133,
+    "name": "Gilbreath.Phase1.period_jump_no_overshoot"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 16,
+    "name": "Gilbreath.Phase2Execution.denseValue_eq"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 34,
+    "name": "Gilbreath.Phase2Execution.innerWrites_spec"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 63,
+    "name": "Gilbreath.Phase2Execution.captured_lane31"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 66,
+    "name": "Gilbreath.Phase2Execution.registerSweep_interior"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 93,
+    "name": "Gilbreath.Phase2Execution.registerRun_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 116,
+    "name": "Gilbreath.Phase2Execution.half2Run_components"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 129,
+    "name": "Gilbreath.Phase2Execution.packedHalf2_low"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 137,
+    "name": "Gilbreath.Phase2Execution.packedHalf2_high"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 146,
+    "name": "Gilbreath.Phase2Execution.encodeSigned_screen"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 156,
+    "name": "Gilbreath.Phase2Execution.orRegisters_false"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 176,
+    "name": "Gilbreath.Phase2Execution.validCount_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 182,
+    "name": "Gilbreath.Phase2Execution.validCount44"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 185,
+    "name": "Gilbreath.Phase2Execution.validCount40"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 193,
+    "name": "Gilbreath.Phase2Execution.screenFlag_false"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 212,
+    "name": "Gilbreath.Phase2Execution.registerRaw_low_active"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 222,
+    "name": "Gilbreath.Phase2Execution.registerRaw_high_active"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 239,
+    "name": "Gilbreath.Phase2Execution.blockFlag_inactive_binary"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 273,
+    "name": "Gilbreath.Phase2Execution.flagScan_false"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 298,
+    "name": "Gilbreath.Phase2Execution.queueNeed_false"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 315,
+    "name": "Gilbreath.Phase2Execution.mem_buildQueue"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 322,
+    "name": "Gilbreath.Phase2Execution.skipped_tile_binary"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 336,
+    "name": "Gilbreath.Phase2Execution.encodeSigned_lt"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 339,
+    "name": "Gilbreath.Phase2Execution.encodeSigned_roundtrip"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 351,
+    "name": "Gilbreath.Phase2Execution.signedDiff_bound"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 357,
+    "name": "Gilbreath.Phase2Execution.encodeSigned_is_rne"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 385,
+    "name": "Gilbreath.Phase2Execution.rawInnerWrites_spec"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 408,
+    "name": "Gilbreath.Phase2Execution.rawRegisterSweep_interior"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 436,
+    "name": "Gilbreath.Phase2Execution.rawRegisterRun_encoded"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 460,
+    "name": "Gilbreath.Phase2Execution.rawDiff_is_rne"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 473,
+    "name": "Gilbreath.Phase2Execution.orRegisters_congr"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 481,
+    "name": "Gilbreath.Phase2Execution.screenFlag_congr"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 503,
+    "name": "Gilbreath.Phase2Execution.rawBlockFlag_eq"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 520,
+    "name": "Gilbreath.Phase2Execution.raw_skipped_tile_binary"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 536,
+    "name": "Gilbreath.Phase2Execution.pass2b_subtile_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 543,
+    "name": "Gilbreath.Phase2Execution.pass2b_subtile_partition"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 546,
+    "name": "Gilbreath.Phase2Execution.pass2b_half2_index"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 551,
+    "name": "Gilbreath.Phase2Execution.pass2b_raw_active"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 566,
+    "name": "Gilbreath.Phase2Execution.singleBit_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 577,
+    "name": "Gilbreath.Phase2Execution.parityWordLoop_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 594,
+    "name": "Gilbreath.Phase2Execution.parityWord_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 603,
+    "name": "Gilbreath.Phase2Execution.jumpedParity_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 614,
+    "name": "Gilbreath.Phase2Execution.subtileRaw_active"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 622,
+    "name": "Gilbreath.Phase2Execution.subtileRaw_magnitude"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 641,
+    "name": "Gilbreath.Phase2Execution.unpackedSeed_represents"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 666,
+    "name": "Gilbreath.Phase2Execution.completion_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 674,
+    "name": "Gilbreath.Phase2Execution.subtile_loads_in_bounds"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 677,
+    "name": "Gilbreath.Phase2Execution.screenFlag_bit_congr"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 688,
+    "name": "Gilbreath.Phase2Execution.paired_screen_low"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 696,
+    "name": "Gilbreath.Phase2Execution.paired_screen_high"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 711,
+    "name": "Gilbreath.Phase2Execution.writeMany_spec"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 725,
+    "name": "Gilbreath.Phase2Execution.candidateList_mem"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 743,
+    "name": "Gilbreath.Phase2Execution.finiteSparseStep_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 801,
+    "name": "Gilbreath.Phase2Execution.bitmapWord_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 811,
+    "name": "Gilbreath.Phase2Execution.candidateWord_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 830,
+    "name": "Gilbreath.Phase2Execution.clippedCandidateWord_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 855,
+    "name": "Gilbreath.Phase2Execution.clearLowest_lt"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 860,
+    "name": "Gilbreath.Phase2Execution.firstSet_spec"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 883,
+    "name": "Gilbreath.Phase2Execution.clearLowest_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 927,
+    "name": "Gilbreath.Phase2Execution.scanCandidatesNat_mem"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 943,
+    "name": "Gilbreath.Phase2Execution.firstSet_eq_ctz"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 962,
+    "name": "Gilbreath.Phase2Execution.clearWord_toNat"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 970,
+    "name": "Gilbreath.Phase2Execution.clearWord_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 983,
+    "name": "Gilbreath.Phase2Execution.scanWord_execution"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 994,
+    "name": "Gilbreath.Phase2Execution.scanWord_mem"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1001,
+    "name": "Gilbreath.Phase2Execution.wordCandidateList_mem"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1024,
+    "name": "Gilbreath.Phase2Execution.executionCandidates_mem"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1048,
+    "name": "Gilbreath.Phase2Execution.finiteCompletion_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1066,
+    "name": "Gilbreath.Phase2Execution.finiteCompletion_inactive_binary"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1087,
+    "name": "Gilbreath.Phase2Execution.wordSparseStep_eq"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1102,
+    "name": "Gilbreath.Phase2Execution.wordCompletion_eq"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1108,
+    "name": "Gilbreath.Phase2Execution.wordCompletion_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1121,
+    "name": "Gilbreath.Phase2Execution.paddedTile_bounded"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1132,
+    "name": "Gilbreath.Phase2Execution.paddedTile_row"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1140,
+    "name": "Gilbreath.Phase2Execution.padded_wordCompletion_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1156,
+    "name": "Gilbreath.Phase2Execution.seedExecution_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1173,
+    "name": "Gilbreath.Phase2Execution.wordExecution_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1186,
+    "name": "Gilbreath.Phase2Execution.wordExecution_active_outside"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1205,
+    "name": "Gilbreath.Phase2Execution.anyActive_false"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1228,
+    "name": "Gilbreath.Phase2Execution.wordExecution_settles_binary"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1242,
+    "name": "Gilbreath.Phase2Execution.scanCandidatesNat_nodup"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1257,
+    "name": "Gilbreath.Phase2Execution.scanWord_nodup"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1260,
+    "name": "Gilbreath.Phase2Execution.scanWord_indices"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1263,
+    "name": "Gilbreath.Phase2Execution.sparse_word_unique_owner"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1267,
+    "name": "Gilbreath.Phase2Execution.sparse_word_read_bounds"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1272,
+    "name": "Gilbreath.Phase2Execution.rawRegisterRun_locality"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1283,
+    "name": "Gilbreath.Phase2Execution.rawBlockFlag_padding"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1304,
+    "name": "Gilbreath.Phase2Execution.checked_raw_skipped_tile_binary"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1340,
+    "name": "Gilbreath.Phase2Execution.activeOrLoop_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1366,
+    "name": "Gilbreath.Phase2Execution.finiteSparseStep_active_formula"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1373,
+    "name": "Gilbreath.Phase2Execution.sourceNewActiveWord_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1392,
+    "name": "Gilbreath.Phase2Execution.sourceParityWord_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1415,
+    "name": "Gilbreath.Phase2Execution.denseAdvance_at"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1422,
+    "name": "Gilbreath.Phase2Execution.denseAny_false"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1438,
+    "name": "Gilbreath.Phase2Execution.tinyControl_sound"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1474,
+    "name": "Gilbreath.Phase2Execution.dense_int_u16_safe"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1490,
+    "name": "Gilbreath.Phase2Execution.wordSparseStep_active_outside"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1500,
+    "name": "Gilbreath.Phase2Execution.sparseControl_sound"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1544,
+    "name": "Gilbreath.Phase2Execution.overflowCheck_false"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1556,
+    "name": "Gilbreath.Phase2Execution.ctaOverflow_eq"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1579,
+    "name": "Gilbreath.Phase2Execution.load_indices"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1588,
+    "name": "Gilbreath.Phase2Execution.sparseSettlement_sound"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1647,
+    "name": "Gilbreath.Phase2Execution.binary_unpad"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1657,
+    "name": "Gilbreath.Phase2Execution.pass2BResult_success_sound"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1711,
+    "name": "Gilbreath.Phase2Execution.pass2BResult_binary"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1727,
+    "name": "Gilbreath.Phase2Execution.pass2bSettlement_details"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1746,
+    "name": "Gilbreath.Phase2Execution.pass2bSettlement_sound"
+  },
+  {
+    "module": "Gilbreath/Phase2Execution.lean",
+    "line": 1753,
+    "name": "Gilbreath.Phase2Execution.pass2bSettlement_horizon"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 30,
+    "name": "Gilbreath.Phase2Host.screenFlags_eq"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 90,
+    "name": "Gilbreath.Phase2Host.supported_registers"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 95,
+    "name": "Gilbreath.Phase2Host.flagWord_zero"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 98,
+    "name": "Gilbreath.Phase2Host.join_right_comm"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 110,
+    "name": "Gilbreath.Phase2Host.aggregate_fold"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 116,
+    "name": "Gilbreath.Phase2Host.aggregate_permutation"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 123,
+    "name": "Gilbreath.Phase2Host.runPhase2_permutation"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 137,
+    "name": "Gilbreath.Phase2Host.aggregate_K_le"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 144,
+    "name": "Gilbreath.Phase2Host.aggregate_unresolved_zero"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 151,
+    "name": "Gilbreath.Phase2Host.aggregate_overflow_zero"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 158,
+    "name": "Gilbreath.Phase2Host.coreBlocks_noHalo"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 162,
+    "name": "Gilbreath.Phase2Host.coreBlocks_le_total"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 171,
+    "name": "Gilbreath.Phase2Host.coreBlocks_positive_core"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 178,
+    "name": "Gilbreath.Phase2Host.tileLength_bound"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 180,
+    "name": "Gilbreath.Phase2Host.screenOverflow_false"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 194,
+    "name": "Gilbreath.Phase2Host.queue_member"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 200,
+    "name": "Gilbreath.Phase2Host.omitted_need_false"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 209,
+    "name": "Gilbreath.Phase2Host.omitted_reduces_count"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 223,
+    "name": "Gilbreath.Phase2Host.aggregate_contains_init"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 227,
+    "name": "Gilbreath.Phase2Host.aggregate_contains_tile"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 231,
+    "name": "Gilbreath.Phase2Host.run_contains_tile"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 243,
+    "name": "Gilbreath.Phase2Host.run_tile_success"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 254,
+    "name": "Gilbreath.Phase2Host.omitted_screen_baseline"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 269,
+    "name": "Gilbreath.Phase2Host.binary_lift_at"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 279,
+    "name": "Gilbreath.Phase2Host.queued_tile_covers"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 300,
+    "name": "Gilbreath.Phase2Host.ordinary_cone"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 306,
+    "name": "Gilbreath.Phase2Host.skipped_tile_covers"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 332,
+    "name": "Gilbreath.Phase2Host.block_covers"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 347,
+    "name": "Gilbreath.Phase2Host.raw_inactive_full"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 355,
+    "name": "Gilbreath.Phase2Host.inactive_block_binary"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 377,
+    "name": "Gilbreath.Phase2Host.omitted_full_screen"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 390,
+    "name": "Gilbreath.Phase2Host.omitted_last_canSkip"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 402,
+    "name": "Gilbreath.Phase2Host.last_384_queued"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 410,
+    "name": "Gilbreath.Phase2Host.last_small_queued"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 420,
+    "name": "Gilbreath.Phase2Host.last_skipped_exact_256_edge"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 435,
+    "name": "Gilbreath.Phase2Host.skipped_final_covers"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 466,
+    "name": "Gilbreath.Phase2Host.queued_final_covers"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 488,
+    "name": "Gilbreath.Phase2Host.runPhase2_noHalo_sound"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 509,
+    "name": "Gilbreath.Phase2Host.runPhase2_halo_sound"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 538,
+    "name": "Gilbreath.Phase2Host.runPhase2_sound"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 556,
+    "name": "Gilbreath.Phase2Host.runPhase2_halo_full_core"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 587,
+    "name": "Gilbreath.Phase2Host.loadedInput_bounded"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 596,
+    "name": "Gilbreath.Phase2Host.pairedFlags_execution"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 635,
+    "name": "Gilbreath.Phase2Host.warp_load_split"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 643,
+    "name": "Gilbreath.Phase2Host.queued_tile_covers_at"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 665,
+    "name": "Gilbreath.Phase2Host.skipped_tile_covers_at"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 692,
+    "name": "Gilbreath.Phase2Host.block_covers_at"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 708,
+    "name": "Gilbreath.Phase2Host.runPhase2_positive"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 725,
+    "name": "Gilbreath.Phase2Host.runPhase2_noHalo_sound_at"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 742,
+    "name": "Gilbreath.Phase2Host.runPhase2_halo_sound_at"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 764,
+    "name": "Gilbreath.Phase2Host.runPhase2_sound_at"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 779,
+    "name": "Gilbreath.Phase2Host.runPhase2_halo_full_core_at"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 791,
+    "name": "Gilbreath.Phase2Host.queue_length_le"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 799,
+    "name": "Gilbreath.Phase2Host.host_geometry_no_wrap"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 811,
+    "name": "Gilbreath.Phase2Host.order_length_no_wrap"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 818,
+    "name": "Gilbreath.Phase2Host.full_input_is_total_block"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 824,
+    "name": "Gilbreath.Phase2Host.active_warp_index"
+  },
+  {
+    "module": "Gilbreath/Phase2Host.lean",
+    "line": 827,
+    "name": "Gilbreath.Phase2Host.queue_flag_read_bounds"
+  },
+  {
+    "module": "Gilbreath/Phase2Pass2A.lean",
+    "line": 7,
+    "name": "Gilbreath.Phase2.five_blocks_binary"
+  },
+  {
+    "module": "Gilbreath/Phase2Pass2A.lean",
+    "line": 16,
+    "name": "Gilbreath.Phase2.pass2a_lookahead"
+  },
+  {
+    "module": "Gilbreath/Phase2Pass2A.lean",
+    "line": 25,
+    "name": "Gilbreath.Phase2.five_blocks_input_bound"
+  },
+  {
+    "module": "Gilbreath/Phase2Pass2A.lean",
+    "line": 30,
+    "name": "Gilbreath.Phase2.register_index_inverse"
+  },
+  {
+    "module": "Gilbreath/Phase2Pass2A.lean",
+    "line": 34,
+    "name": "Gilbreath.Phase2.register_neighbor"
+  },
+  {
+    "module": "Gilbreath/Phase2Pass2A.lean",
+    "line": 37,
+    "name": "Gilbreath.Phase2.shuffle_neighbor"
+  },
+  {
+    "module": "Gilbreath/Phase2Pass2A.lean",
+    "line": 51,
+    "name": "Gilbreath.Phase2.boundedRun_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Pass2A.lean",
+    "line": 61,
+    "name": "Gilbreath.Phase2.pass2a_register_capacity"
+  },
+  {
+    "module": "Gilbreath/Phase2Pass2A.lean",
+    "line": 64,
+    "name": "Gilbreath.Phase2.pass2a_register_capacity384"
+  },
+  {
+    "module": "Gilbreath/Phase2Pass2A.lean",
+    "line": 68,
+    "name": "Gilbreath.Phase2.inspected_row_offbyone"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 66,
+    "name": "Gilbreath.Phase2Queue.fresh_invariant"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 75,
+    "name": "Gilbreath.Phase2Queue.pending_not_owner"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 83,
+    "name": "Gilbreath.Phase2Queue.append_lookup"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 94,
+    "name": "Gilbreath.Phase2Queue.reserve_invariant"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 153,
+    "name": "Gilbreath.Phase2Queue.skip_invariant"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 183,
+    "name": "Gilbreath.Phase2Queue.store_invariant"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 224,
+    "name": "Gilbreath.Phase2Queue.threadStep_invariant"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 240,
+    "name": "Gilbreath.Phase2Queue.run_invariant"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 248,
+    "name": "Gilbreath.Phase2Queue.terminal_owners_mem"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 269,
+    "name": "Gilbreath.Phase2Queue.terminal_owners_permutation"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 276,
+    "name": "Gilbreath.Phase2Queue.finished_with_slot"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 290,
+    "name": "Gilbreath.Phase2Queue.terminal_physical_slot"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 305,
+    "name": "Gilbreath.Phase2Queue.terminal_output_eq_owners"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 315,
+    "name": "Gilbreath.Phase2Queue.completed_output_permutation"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 322,
+    "name": "Gilbreath.Phase2Queue.completed_counter_eq"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 329,
+    "name": "Gilbreath.Phase2Queue.counter_bound"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 339,
+    "name": "Gilbreath.Phase2Queue.reservation_slot_bound"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 346,
+    "name": "Gilbreath.Phase2Queue.reserved_slot_bound"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 369,
+    "name": "Gilbreath.Phase2Queue.completed_queue_permutation"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 377,
+    "name": "Gilbreath.Phase2Queue.completed_queue_counter"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 385,
+    "name": "Gilbreath.Phase2Queue.executeQueue_invariant"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 391,
+    "name": "Gilbreath.Phase2Queue.completed_queue_physical_slot"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 406,
+    "name": "Gilbreath.Phase2Queue.atomicAddOne_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 413,
+    "name": "Gilbreath.Phase2Queue.execute_counter_bound"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 418,
+    "name": "Gilbreath.Phase2Queue.execute_counter_u32"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 426,
+    "name": "Gilbreath.Phase2Queue.execute_reservation_safe"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 441,
+    "name": "Gilbreath.Phase2Queue.queue_launch_coverage"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 444,
+    "name": "Gilbreath.Phase2Queue.queue_thread_unique"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 450,
+    "name": "Gilbreath.Phase2Queue.screen_launch_coverage"
+  },
+  {
+    "module": "Gilbreath/Phase2Queue.lean",
+    "line": 458,
+    "name": "Gilbreath.Phase2Queue.screen_extra_warps_return"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 8,
+    "name": "Gilbreath.Phase2.parity_absDiff"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 22,
+    "name": "Gilbreath.Phase2.row_parity"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 28,
+    "name": "Gilbreath.Phase2.frow_add"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 37,
+    "name": "Gilbreath.Phase2.xor_four"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 41,
+    "name": "Gilbreath.Phase2.frow_xor"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 47,
+    "name": "Gilbreath.Phase2.frow_shift"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 54,
+    "name": "Gilbreath.Phase2.frobenius"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 67,
+    "name": "Gilbreath.Phase2.parity_jump256"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 93,
+    "name": "Gilbreath.Phase2.seed_represents"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 106,
+    "name": "Gilbreath.Phase2.active_has_candidate"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 128,
+    "name": "Gilbreath.Phase2.sparseStep_represents"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 154,
+    "name": "Gilbreath.Phase2.sparseRun_exact"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 164,
+    "name": "Gilbreath.Phase2.partial_word_clip"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 169,
+    "name": "Gilbreath.Phase2.word_successor_index"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 177,
+    "name": "Gilbreath.Phase2.wordNext_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 190,
+    "name": "Gilbreath.Phase2.wordCandidates_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 197,
+    "name": "Gilbreath.Phase2.wordParityStep_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 206,
+    "name": "Gilbreath.Phase2.tailMask_table"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 209,
+    "name": "Gilbreath.Phase2.clipWord_bit"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 216,
+    "name": "Gilbreath.Phase2.packed_jump256"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 226,
+    "name": "Gilbreath.Phase2.last_word_mask_domain"
+  },
+  {
+    "module": "Gilbreath/Phase2Sparse.lean",
+    "line": 231,
+    "name": "Gilbreath.Phase2.last_word_clipped"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 14,
+    "name": "Gilbreath.Presieve.primeMask_bit"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 46,
+    "name": "Gilbreath.Presieve.groupMask_bit"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 54,
+    "name": "Gilbreath.Presieve.periods_valid"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 62,
+    "name": "Gilbreath.Presieve.tableByte_bit"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 82,
+    "name": "Gilbreath.Presieve.positionedByte_bit"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 102,
+    "name": "Gilbreath.Presieve.flatWord_byte"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 113,
+    "name": "Gilbreath.Presieve.flatWord_bit"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 126,
+    "name": "Gilbreath.Presieve.offsetRun_exact"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 139,
+    "name": "Gilbreath.Presieve.device_lookup_exact"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 164,
+    "name": "Gilbreath.Presieve.combineWords_bit"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 176,
+    "name": "Gilbreath.Presieve.group_prime_bounds"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 178,
+    "name": "Gilbreath.Presieve.group_prime_membership"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 182,
+    "name": "Gilbreath.Presieve.groups_exact"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 194,
+    "name": "Gilbreath.Presieve.initializedWord_exact"
+  },
+  {
+    "module": "Gilbreath/PresieveExecution.lean",
+    "line": 208,
+    "name": "Gilbreath.Presieve.presieve_never_marks_prime"
+  },
+  {
+    "module": "Gilbreath/PrimeFactors.lean",
+    "line": 6,
+    "name": "Gilbreath.Problem.composite_proper_divisor"
+  },
+  {
+    "module": "Gilbreath/PrimeFactors.lean",
+    "line": 19,
+    "name": "Gilbreath.Problem.exists_prime_factor"
+  },
+  {
+    "module": "Gilbreath/PrimeFactors.lean",
+    "line": 29,
+    "name": "Gilbreath.Problem.composite_small_prime_factor"
+  },
+  {
+    "module": "Gilbreath/PrimeFactors.lean",
+    "line": 52,
+    "name": "Gilbreath.Problem.prime_iff_no_small_prime_factor"
+  },
+  {
+    "module": "Gilbreath/PrimeFactors.lean",
+    "line": 69,
+    "name": "Gilbreath.Problem.square_bound_iff"
+  },
+  {
+    "module": "Gilbreath/Problem.lean",
+    "line": 13,
+    "name": "Gilbreath.Problem.prime_iff_divisors"
+  },
+  {
+    "module": "Gilbreath/Problem.lean",
+    "line": 24,
+    "name": "Gilbreath.Problem.prime_gt_two_odd"
+  },
+  {
+    "module": "Gilbreath/Problem.lean",
+    "line": 37,
+    "name": "Gilbreath.Problem.mem_primesBelow"
+  },
+  {
+    "module": "Gilbreath/Problem.lean",
+    "line": 48,
+    "name": "Gilbreath.Problem.even_endpoint_not_prime"
+  },
+  {
+    "module": "Gilbreath/Problem.lean",
+    "line": 53,
+    "name": "Gilbreath.Problem.primesBelow_ordered"
+  },
+  {
+    "module": "Gilbreath/Problem.lean",
+    "line": 59,
+    "name": "Gilbreath.Problem.enumerated_prime"
+  },
+  {
+    "module": "Gilbreath/Problem.lean",
+    "line": 64,
+    "name": "Gilbreath.Problem.enumerated_increasing"
+  },
+  {
+    "module": "Gilbreath/Problem.lean",
+    "line": 70,
+    "name": "Gilbreath.Problem.enumerated_tail_odd"
+  },
+  {
+    "module": "Gilbreath/Problem.lean",
+    "line": 77,
+    "name": "Gilbreath.Problem.primesBelow_length_ge_two"
+  },
+  {
+    "module": "Gilbreath/Problem.lean",
+    "line": 88,
+    "name": "Gilbreath.Problem.even_endpoint_count"
+  },
+  {
+    "module": "Gilbreath/Problem.lean",
+    "line": 96,
+    "name": "Gilbreath.Problem.gilbreathBelow_of_settlement"
+  },
+  {
+    "module": "Gilbreath/RootCorrection.lean",
+    "line": 15,
+    "name": "Gilbreath.RootCorrection.raiseRoot_spec"
+  },
+  {
+    "module": "Gilbreath/RootCorrection.lean",
+    "line": 27,
+    "name": "Gilbreath.RootCorrection.lowerRoot_spec"
+  },
+  {
+    "module": "Gilbreath/RootCorrection.lean",
+    "line": 40,
+    "name": "Gilbreath.RootCorrection.lowerRoot_le"
+  },
+  {
+    "module": "Gilbreath/RootCorrection.lean",
+    "line": 47,
+    "name": "Gilbreath.RootCorrection.correctedRoot_exact"
+  },
+  {
+    "module": "Gilbreath/RootCorrection.lean",
+    "line": 60,
+    "name": "Gilbreath.RootCorrection.correctedRoot_limit"
+  },
+  {
+    "module": "Gilbreath/RootCorrection.lean",
+    "line": 70,
+    "name": "Gilbreath.RootCorrection.correction_products_safe"
+  },
+  {
+    "module": "Gilbreath/RootCorrection.lean",
+    "line": 76,
+    "name": "Gilbreath.RootCorrection.raiseRoot_bound"
+  },
+  {
+    "module": "Gilbreath/RootCorrection.lean",
+    "line": 83,
+    "name": "Gilbreath.RootCorrection.correction_state_bound"
+  },
+  {
+    "module": "Gilbreath/RootCorrection.lean",
+    "line": 92,
+    "name": "Gilbreath.RootCorrection.base_limit_u32"
+  },
+  {
+    "module": "Gilbreath/RunHistory.lean",
+    "line": 15,
+    "name": "Gilbreath.RunHistory.verified_records_semantic"
+  },
+  {
+    "module": "Gilbreath/RunHistory.lean",
+    "line": 34,
+    "name": "Gilbreath.RunHistory.verified_history_gilbreath"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 15,
+    "name": "Gilbreath.RuntimeCounters.projectBatches_flatten"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 19,
+    "name": "Gilbreath.RuntimeCounters.fixed_written"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 37,
+    "name": "Gilbreath.RuntimeCounters.coarseBatches_records"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 42,
+    "name": "Gilbreath.RuntimeCounters.segmentBatches_records"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 47,
+    "name": "Gilbreath.RuntimeCounters.segment_records_bound"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 76,
+    "name": "Gilbreath.RuntimeCounters.segment_destination_bound"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 85,
+    "name": "Gilbreath.RuntimeCounters.destination_counter_prefix"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 96,
+    "name": "Gilbreath.RuntimeCounters.segment_destination_u32"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 109,
+    "name": "Gilbreath.RuntimeCounters.attempt_flag"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 114,
+    "name": "Gilbreath.RuntimeCounters.attempt_counter"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 118,
+    "name": "Gilbreath.RuntimeCounters.successful_attempt"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 126,
+    "name": "Gilbreath.RuntimeCounters.coarse_retry_u32"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 138,
+    "name": "Gilbreath.RuntimeCounters.segment_retry_reset_conservation"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 154,
+    "name": "Gilbreath.RuntimeCounters.restrict_interval_perm"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 173,
+    "name": "Gilbreath.RuntimeCounters.coarse_projection_length"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 201,
+    "name": "Gilbreath.RuntimeCounters.physical_coarse_period_bound"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 239,
+    "name": "Gilbreath.RuntimeCounters.coarsePrograms_flatten"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 253,
+    "name": "Gilbreath.RuntimeCounters.sum_ite_filter"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 259,
+    "name": "Gilbreath.RuntimeCounters.coarsePrograms_period_bound"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 303,
+    "name": "Gilbreath.RuntimeCounters.largeEntries_values"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 317,
+    "name": "Gilbreath.RuntimeCounters.sourceEntries_values_nodup"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 337,
+    "name": "Gilbreath.RuntimeCounters.coarse_records_bound"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 382,
+    "name": "Gilbreath.RuntimeCounters.localAtomicQueues_records"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 409,
+    "name": "Gilbreath.RuntimeCounters.coarseAtomicQueues_records"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 414,
+    "name": "Gilbreath.RuntimeCounters.segmentAtomicQueues_records"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 435,
+    "name": "Gilbreath.RuntimeCounters.member_length_le_flatten"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 448,
+    "name": "Gilbreath.RuntimeCounters.destination_safe"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 463,
+    "name": "Gilbreath.RuntimeCounters.maximumCount_le"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 473,
+    "name": "Gilbreath.RuntimeCounters.maximumCount_le_iff"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 479,
+    "name": "Gilbreath.RuntimeCounters.common_attempt_flags"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 499,
+    "name": "Gilbreath.RuntimeCounters.common_safe"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 527,
+    "name": "Gilbreath.RuntimeCounters.common_execution_safe"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 568,
+    "name": "Gilbreath.RuntimeCounters.physical_completed_safe"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 585,
+    "name": "Gilbreath.RuntimeCounters.emit_operational_safe"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 592,
+    "name": "Gilbreath.RuntimeCounters.destination_atomic_add"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 609,
+    "name": "Gilbreath.RuntimeCounters.align4_word"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 627,
+    "name": "Gilbreath.RuntimeCounters.sourceGrow_exact"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 649,
+    "name": "Gilbreath.RuntimeCounters.coarse_growth_word"
+  },
+  {
+    "module": "Gilbreath/RuntimeCounters.lean",
+    "line": 658,
+    "name": "Gilbreath.RuntimeCounters.segment_growth_word"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 11,
+    "name": "Gilbreath.ScatterProjection.decode_lt_iff"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 21,
+    "name": "Gilbreath.ScatterProjection.scalarTrace_sorted"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 37,
+    "name": "Gilbreath.ScatterProjection.intervalTrace_sorted"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 45,
+    "name": "Gilbreath.ScatterProjection.intervalTrace_hit_bounds"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 56,
+    "name": "Gilbreath.ScatterProjection.restrict_interval_before"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 66,
+    "name": "Gilbreath.ScatterProjection.restrict_interval_after"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 78,
+    "name": "Gilbreath.ScatterProjection.restrict_cyclic_sorted"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 98,
+    "name": "Gilbreath.ScatterProjection.restrict_cyclic_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 110,
+    "name": "Gilbreath.ScatterProjection.aligned_split_side"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 119,
+    "name": "Gilbreath.ScatterProjection.recordHit_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 126,
+    "name": "Gilbreath.ScatterProjection.recordFine_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 131,
+    "name": "Gilbreath.ScatterProjection.recordFor_u32"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 138,
+    "name": "Gilbreath.ScatterProjection.record_global_segment"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 142,
+    "name": "Gilbreath.ScatterProjection.local_hit_translation"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 145,
+    "name": "Gilbreath.ScatterProjection.fine_transport_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 154,
+    "name": "Gilbreath.ScatterProjection.intervalTrace_empty"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 162,
+    "name": "Gilbreath.ScatterProjection.restrict_scalar_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 174,
+    "name": "Gilbreath.ScatterProjection.canonicalProgram_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 187,
+    "name": "Gilbreath.ScatterProjection.mediumSplit_bounds"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 199,
+    "name": "Gilbreath.ScatterProjection.midSplit_bounds"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 208,
+    "name": "Gilbreath.ScatterProjection.source_split_segment_side"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 220,
+    "name": "Gilbreath.ScatterProjection.pushRound_conserves"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 246,
+    "name": "Gilbreath.ScatterProjection.groupTagged_conserves"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 259,
+    "name": "Gilbreath.ScatterProjection.tagEvents_values"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 269,
+    "name": "Gilbreath.ScatterProjection.groupedRounds_conserves"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 294,
+    "name": "Gilbreath.ScatterProjection.stageOutput_success"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 304,
+    "name": "Gilbreath.ScatterProjection.completed_stage_conserves"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 326,
+    "name": "Gilbreath.ScatterProjection.Interleaves.filterMap"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 343,
+    "name": "Gilbreath.ScatterProjection.segmentProjection_eq"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 351,
+    "name": "Gilbreath.ScatterProjection.projected_cyclic_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 360,
+    "name": "Gilbreath.ScatterProjection.projected_scalar_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 368,
+    "name": "Gilbreath.ScatterProjection.completed_stage_projection"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 382,
+    "name": "Gilbreath.ScatterProjection.projected_bitmap_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 391,
+    "name": "Gilbreath.ScatterProjection.chunk_geometry"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 426,
+    "name": "Gilbreath.ScatterProjection.physical_geometry"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 461,
+    "name": "Gilbreath.ScatterProjection.physicalProgram_projected_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 511,
+    "name": "Gilbreath.ScatterProjection.StageControls.conserves"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 516,
+    "name": "Gilbreath.ScatterProjection.StageControls.success"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 522,
+    "name": "Gilbreath.ScatterProjection.completed_two_stage_transport"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 541,
+    "name": "Gilbreath.ScatterProjection.physicalPrograms_projected_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 559,
+    "name": "Gilbreath.ScatterProjection.completed_physical_projection"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 583,
+    "name": "Gilbreath.ScatterProjection.vectorBlocks_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 592,
+    "name": "Gilbreath.ScatterProjection.fineVectorIndices_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 618,
+    "name": "Gilbreath.ScatterProjection.coarseFineProjection_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 639,
+    "name": "Gilbreath.ScatterProjection.coarseFineProjection_list"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 660,
+    "name": "Gilbreath.ScatterProjection.coarse_then_fine_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 681,
+    "name": "Gilbreath.ScatterProjection.StageControls.projected_conserves"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 689,
+    "name": "Gilbreath.ScatterProjection.physicalProgram_hit_bounds"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 717,
+    "name": "Gilbreath.ScatterProjection.medium_other_chunk_empty"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 739,
+    "name": "Gilbreath.ScatterProjection.range_select_flatten"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 758,
+    "name": "Gilbreath.ScatterProjection.mediumChunks_projected_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 823,
+    "name": "Gilbreath.ScatterProjection.wholePrimePrograms_projected_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 842,
+    "name": "Gilbreath.ScatterProjection.wholePrograms_projected_exact"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 891,
+    "name": "Gilbreath.ScatterProjection.FixedBufferControls.success"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 897,
+    "name": "Gilbreath.ScatterProjection.FixedBufferControls.conserves"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 910,
+    "name": "Gilbreath.ScatterProjection.completed_whole_projection"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 927,
+    "name": "Gilbreath.ScatterProjection.FixedBufferControls.transported"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 935,
+    "name": "Gilbreath.ScatterProjection.coarse_then_fine_list"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 951,
+    "name": "Gilbreath.ScatterProjection.completed_coarse_fine_transport"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 982,
+    "name": "Gilbreath.ScatterProjection.taggedWholePrograms_values"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 994,
+    "name": "Gilbreath.ScatterProjection.source_stages_partition"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 1005,
+    "name": "Gilbreath.ScatterProjection.wholePrimePrograms_hit_base"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 1027,
+    "name": "Gilbreath.ScatterProjection.wholePrograms_hit_base"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 1040,
+    "name": "Gilbreath.ScatterProjection.wholePrimePrograms_hit_bounds"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 1061,
+    "name": "Gilbreath.ScatterProjection.wholePrograms_hit_bounds"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 1075,
+    "name": "Gilbreath.ScatterProjection.completed_whole_hit_bounds"
+  },
+  {
+    "module": "Gilbreath/ScatterProjection.lean",
+    "line": 1089,
+    "name": "Gilbreath.ScatterProjection.completed_source_pipeline"
+  },
+  {
+    "module": "Gilbreath/SeamGluing.lean",
+    "line": 6,
+    "name": "Gilbreath.local_window_row"
+  },
+  {
+    "module": "Gilbreath/SeamGluing.lean",
+    "line": 16,
+    "name": "Gilbreath.finite_seam_gluing"
+  },
+  {
+    "module": "Gilbreath/SeamGluing.lean",
+    "line": 43,
+    "name": "Gilbreath.binaryOn_append"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 21,
+    "name": "Gilbreath.Phase1.Buckets.reserve_counter"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 24,
+    "name": "Gilbreath.Phase1.Buckets.reserve_flag"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 30,
+    "name": "Gilbreath.Phase1.Buckets.reserve_exact"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 37,
+    "name": "Gilbreath.Phase1.Buckets.reserve_slots"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 42,
+    "name": "Gilbreath.Phase1.Buckets.reserve_natural_nonwrap"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 48,
+    "name": "Gilbreath.Phase1.Buckets.spill_counter"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 54,
+    "name": "Gilbreath.Phase1.Buckets.spill_flag"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 61,
+    "name": "Gilbreath.Phase1.Buckets.spill_exact"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 77,
+    "name": "Gilbreath.Phase1.Buckets.bufferedRound_counter"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 82,
+    "name": "Gilbreath.Phase1.Buckets.bufferedRound_exact"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 89,
+    "name": "Gilbreath.Phase1.Buckets.bufferedRound_conserves"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 111,
+    "name": "Gilbreath.Phase1.Buckets.pushes_shape"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 136,
+    "name": "Gilbreath.Phase1.Buckets.sourceRound_eq_bufferedRound"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 145,
+    "name": "Gilbreath.Phase1.Buckets.sourceRound_conserves"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 151,
+    "name": "Gilbreath.Phase1.Buckets.reservation_ranges_disjoint"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 154,
+    "name": "Gilbreath.Phase1.Buckets.sourceRound_slots"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 165,
+    "name": "Gilbreath.Phase1.Buckets.scalarTrace_length_le_fuel"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 177,
+    "name": "Gilbreath.Phase1.Buckets.scalarTrace_length_of_stop"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 186,
+    "name": "Gilbreath.Phase1.Buckets.scalarTrace_period_length"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 201,
+    "name": "Gilbreath.Phase1.Buckets.intervalTrace_length"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 217,
+    "name": "Gilbreath.Phase1.Buckets.map_nodup_on"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 232,
+    "name": "Gilbreath.Phase1.Buckets.wheel_list_length"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 251,
+    "name": "Gilbreath.Phase1.Buckets.count_below"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 263,
+    "name": "Gilbreath.Phase1.Buckets.sum_belowWeight"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 270,
+    "name": "Gilbreath.Phase1.Buckets.sum_belowWeight_bound"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 279,
+    "name": "Gilbreath.Phase1.Buckets.floor_five_weights"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 301,
+    "name": "Gilbreath.Phase1.Buckets.sum_map_add"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 307,
+    "name": "Gilbreath.Phase1.Buckets.sum_map_le"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 317,
+    "name": "Gilbreath.Phase1.Buckets.floor_sum_production"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 331,
+    "name": "Gilbreath.Phase1.Buckets.sum_map_period_bound"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 341,
+    "name": "Gilbreath.Phase1.Buckets.coarse_counter_bound"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 350,
+    "name": "Gilbreath.Phase1.Buckets.segment_counter_bound"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 366,
+    "name": "Gilbreath.Phase1.Buckets.production_counter_u32"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 368,
+    "name": "Gilbreath.Phase1.Buckets.coarse_capacity_growth_nonwrap"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 371,
+    "name": "Gilbreath.Phase1.Buckets.segment_capacity_growth_nonwrap"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 382,
+    "name": "Gilbreath.Phase1.Buckets.Interleaves.conserves"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 393,
+    "name": "Gilbreath.Phase1.Buckets.scheduled_round_conserves"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 399,
+    "name": "Gilbreath.Phase1.Buckets.mem_map_decode_self"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 412,
+    "name": "Gilbreath.Phase1.Buckets.restrict_decoded_bounds"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 420,
+    "name": "Gilbreath.Phase1.Buckets.restrict_cyclic_perm"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 450,
+    "name": "Gilbreath.Phase1.Buckets.PrimeProgram.eligible"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 462,
+    "name": "Gilbreath.Phase1.Buckets.bucketPrograms_length_bound"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 482,
+    "name": "Gilbreath.Phase1.Buckets.actual_coarse_bucket_counter"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 506,
+    "name": "Gilbreath.Phase1.Buckets.reserveBatches_flag"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 513,
+    "name": "Gilbreath.Phase1.Buckets.reserveBatches_counter"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 520,
+    "name": "Gilbreath.Phase1.Buckets.reserveBatches_exact"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 530,
+    "name": "Gilbreath.Phase1.Buckets.reserveBatches_append"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 539,
+    "name": "Gilbreath.Phase1.Buckets.reserveBatches_singletons"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 545,
+    "name": "Gilbreath.Phase1.Buckets.sourceRound_eq_reservation_batches"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 550,
+    "name": "Gilbreath.Phase1.Buckets.roundBatches_conserve"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 566,
+    "name": "Gilbreath.Phase1.Buckets.concurrent_reservations_conserve"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 574,
+    "name": "Gilbreath.Phase1.Buckets.actual_segment_bucket_counter"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 599,
+    "name": "Gilbreath.Phase1.Buckets.counter32_exact"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 615,
+    "name": "Gilbreath.Phase1.Buckets.production_counter32_exact"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 625,
+    "name": "Gilbreath.Phase1.Buckets.work_counter_bound"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 629,
+    "name": "Gilbreath.Phase1.Buckets.dynamic_batch_partition"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 634,
+    "name": "Gilbreath.Phase1.Buckets.fineChunk_covers"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 638,
+    "name": "Gilbreath.Phase1.Buckets.fineChunk_unique_owner"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 658,
+    "name": "Gilbreath.Phase1.Buckets.packRecord_exact"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 673,
+    "name": "Gilbreath.Phase1.Buckets.unpackRecord_exact"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 680,
+    "name": "Gilbreath.Phase1.Buckets.packRecord_u32"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 686,
+    "name": "Gilbreath.Phase1.Buckets.uint4_partition"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 690,
+    "name": "Gilbreath.Phase1.Buckets.reserveBatches_safe"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 704,
+    "name": "Gilbreath.Phase1.Buckets.reserveBatches_capacity"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 714,
+    "name": "Gilbreath.Phase1.Buckets.reserveBatches_overflow_iff"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 725,
+    "name": "Gilbreath.Phase1.Buckets.growCap_progress"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 736,
+    "name": "Gilbreath.Phase1.Buckets.retryCapacity_sufficient"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 747,
+    "name": "Gilbreath.Phase1.Buckets.coarse_retry_step_nonwrap"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 753,
+    "name": "Gilbreath.Phase1.Buckets.segment_retry_step_nonwrap"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 759,
+    "name": "Gilbreath.Phase1.Buckets.mapped_rounds_conserve"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 770,
+    "name": "Gilbreath.Phase1.Buckets.buffer_pipeline_exact"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 780,
+    "name": "Gilbreath.Phase1.Buckets.buffer_pipeline_marking"
+  },
+  {
+    "module": "Gilbreath/SieveBuckets.lean",
+    "line": 789,
+    "name": "Gilbreath.Phase1.Buckets.fineChunk_arithmetic_nonwrap"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 13,
+    "name": "Gilbreath.Phase1.offset_succ"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 17,
+    "name": "Gilbreath.Phase1.scalarRun_succ_right"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 24,
+    "name": "Gilbreath.Phase1.unrolled_state_mod"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 35,
+    "name": "Gilbreath.Phase1.unrolled_state"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 39,
+    "name": "Gilbreath.Phase1.unrolled_next"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 43,
+    "name": "Gilbreath.Phase1.unrolledBlock_exact"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 51,
+    "name": "Gilbreath.Phase1.offset_strict"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 59,
+    "name": "Gilbreath.Phase1.offset_mono"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 72,
+    "name": "Gilbreath.Phase1.unrolled_offsets_bound"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 79,
+    "name": "Gilbreath.Phase1.scalarTrace_full"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 94,
+    "name": "Gilbreath.Phase1.scalarTrace_block"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 118,
+    "name": "Gilbreath.Phase1.tier1bTrace_eq_scalar"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 145,
+    "name": "Gilbreath.Phase1.tier1b_initialized_complete"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 158,
+    "name": "Gilbreath.Phase1.multiplier_periods"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 167,
+    "name": "Gilbreath.Phase1.jumpPeriods_stateAt"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 185,
+    "name": "Gilbreath.Phase1.canonical_hit_byte"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 192,
+    "name": "Gilbreath.Phase1.sliceLoop_eq_filter"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 210,
+    "name": "Gilbreath.Phase1.sliceLoop_complete"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 233,
+    "name": "Gilbreath.Phase1.tier1aTrace_complete"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 263,
+    "name": "Gilbreath.Phase1.tier1aTrace_complete_all"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 276,
+    "name": "Gilbreath.Phase1.decodeHit_threshold"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 282,
+    "name": "Gilbreath.Phase1.sliceLoop_decoded"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 301,
+    "name": "Gilbreath.Phase1.tier1a_initialized_complete"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 338,
+    "name": "Gilbreath.Phase1.intervalTrace_complete"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 350,
+    "name": "Gilbreath.Phase1.cyclicTrace_complete"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 370,
+    "name": "Gilbreath.Phase1.intervalTrace_nodup"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 377,
+    "name": "Gilbreath.Phase1.cyclicTrace_nodup"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 394,
+    "name": "Gilbreath.Phase1.cyclicTrace_perm"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 422,
+    "name": "Gilbreath.Phase1.markTrace_exact"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 431,
+    "name": "Gilbreath.Phase1.marking_permutation"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 437,
+    "name": "Gilbreath.Phase1.decoded_interval_marking"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 456,
+    "name": "Gilbreath.Phase1.single_mask_bit"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 462,
+    "name": "Gilbreath.Phase1.hitWord_bit_injective"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 466,
+    "name": "Gilbreath.Phase1.markWord_exact"
+  },
+  {
+    "module": "Gilbreath/SieveExecution.lean",
+    "line": 479,
+    "name": "Gilbreath.Phase1.markWords_exact"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 14,
+    "name": "Gilbreath.SieveMemory.hit_location_injective"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 18,
+    "name": "Gilbreath.SieveMemory.insertHit_exact"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 36,
+    "name": "Gilbreath.SieveMemory.writeHits_exact"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 46,
+    "name": "Gilbreath.SieveMemory.writeHits_order_independent"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 55,
+    "name": "Gilbreath.SieveMemory.initialMemory_exact"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 70,
+    "name": "Gilbreath.SieveMemory.insertHit_in_bounds"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 83,
+    "name": "Gilbreath.SieveMemory.writeByte_exact"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 107,
+    "name": "Gilbreath.SieveMemory.private_byte_owners"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 117,
+    "name": "Gilbreath.SieveMemory.clipBits_exact"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 143,
+    "name": "Gilbreath.SieveMemory.clipByte_exact"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 163,
+    "name": "Gilbreath.SieveMemory.readByte_bit"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 176,
+    "name": "Gilbreath.SieveMemory.clipOne_exact"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 191,
+    "name": "Gilbreath.SieveMemory.clipBytes_exact"
+  },
+  {
+    "module": "Gilbreath/SieveMemory.lean",
+    "line": 207,
+    "name": "Gilbreath.SieveMemory.threadClip_exact"
+  },
+  {
+    "module": "Gilbreath/SourceConfiguration.lean",
+    "line": 30,
+    "name": "Gilbreath.SourceConfiguration.sparseSweep_supported"
+  },
+  {
+    "module": "Gilbreath/SourceConfiguration.lean",
+    "line": 33,
+    "name": "Gilbreath.SourceConfiguration.production_supported"
+  },
+  {
+    "module": "Gilbreath/SourceConfiguration.lean",
+    "line": 35,
+    "name": "Gilbreath.SourceConfiguration.initial_capacity_words"
+  },
+  {
+    "module": "Gilbreath/SourceConfiguration.lean",
+    "line": 42,
+    "name": "Gilbreath.SourceConfiguration.segment_estimate_margin"
+  },
+  {
+    "module": "Gilbreath/SourceGluing.lean",
+    "line": 8,
+    "name": "Gilbreath.SourceGluing.task_member_bounds"
+  },
+  {
+    "module": "Gilbreath/SourceGluing.lean",
+    "line": 34,
+    "name": "Gilbreath.SourceGluing.window_row_agreement"
+  },
+  {
+    "module": "Gilbreath/SourceGluing.lean",
+    "line": 44,
+    "name": "Gilbreath.SourceGluing.cpu_row_agreement"
+  },
+  {
+    "module": "Gilbreath/SourceGluing.lean",
+    "line": 54,
+    "name": "Gilbreath.SourceGluing.lift_settlement"
+  },
+  {
+    "module": "Gilbreath/SourceGluing.lean",
+    "line": 69,
+    "name": "Gilbreath.SourceGluing.global_settlement"
+  },
+  {
+    "module": "Gilbreath/SpotCheck.lean",
+    "line": 7,
+    "name": "Gilbreath.SpotCheck.intervalOutput_exact"
+  },
+  {
+    "module": "Gilbreath/SpotCheck.lean",
+    "line": 27,
+    "name": "Gilbreath.SpotCheck.passed_same"
+  },
+  {
+    "module": "Gilbreath/SpotCheck.lean",
+    "line": 30,
+    "name": "Gilbreath.SpotCheck.lastAfter_getD"
+  },
+  {
+    "module": "Gilbreath/SpotCheck.lean",
+    "line": 40,
+    "name": "Gilbreath.SpotCheck.lastAfter_last"
+  },
+  {
+    "module": "Gilbreath/SpotCheck.lean",
+    "line": 48,
+    "name": "Gilbreath.SpotCheck.interval_spot_passed"
+  },
+  {
+    "module": "Gilbreath/SpotCheck.lean",
+    "line": 59,
+    "name": "Gilbreath.SpotCheck.passed_chunks"
+  },
+  {
+    "module": "Gilbreath/SpotCheck.lean",
+    "line": 75,
+    "name": "Gilbreath.SpotCheck.phase1_first_segment"
+  },
+  {
+    "module": "Gilbreath/SpotCheck.lean",
+    "line": 89,
+    "name": "Gilbreath.SpotCheck.phase1_commit_guard"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 32,
+    "name": "Gilbreath.SuperSegment.halfGaps_cons_cons"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 36,
+    "name": "Gilbreath.SuperSegment.halfGaps_get"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 51,
+    "name": "Gilbreath.SuperSegment.source_flags"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 60,
+    "name": "Gilbreath.SuperSegment.phase1_totalGaps"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 67,
+    "name": "Gilbreath.SuperSegment.coreGapCount_bound"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 72,
+    "name": "Gilbreath.SuperSegment.phase1_core_le_total"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 85,
+    "name": "Gilbreath.SuperSegment.phase1_noHalo_total"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 103,
+    "name": "Gilbreath.SuperSegment.phase1_input_pair"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 114,
+    "name": "Gilbreath.SuperSegment.phase1_row_pair"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 127,
+    "name": "Gilbreath.SuperSegment.runSuper_positive"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 133,
+    "name": "Gilbreath.SuperSegment.runSuper_raw_sound_at"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 164,
+    "name": "Gilbreath.SuperSegment.runSuper_window_sound_at"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 192,
+    "name": "Gilbreath.SuperSegment.runSuper_exact"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 218,
+    "name": "Gilbreath.SuperSegment.runSuper_settled_at"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 237,
+    "name": "Gilbreath.SuperSegment.phase1_halo_extent"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 253,
+    "name": "Gilbreath.SuperSegment.runSuper_halo_settled_at"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 279,
+    "name": "Gilbreath.SuperSegment.runSuper_final_settled_at"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 300,
+    "name": "Gilbreath.SuperSegment.runSuper_input_pair_interval"
+  },
+  {
+    "module": "Gilbreath/SuperSegment.lean",
+    "line": 315,
+    "name": "Gilbreath.SuperSegment.runSuper_geometry_u32"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 8,
+    "name": "Gilbreath.TaskGeometry.generated_shape"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 23,
+    "name": "Gilbreath.TaskGeometry.generated_alignment"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 40,
+    "name": "Gilbreath.TaskGeometry.pred_mul"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 46,
+    "name": "Gilbreath.TaskGeometry.ceil_last"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 53,
+    "name": "Gilbreath.TaskGeometry.selected_core_last"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 61,
+    "name": "Gilbreath.TaskGeometry.add_halo_last"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 67,
+    "name": "Gilbreath.TaskGeometry.task_last_start"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 78,
+    "name": "Gilbreath.TaskGeometry.task_end_bound"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 85,
+    "name": "Gilbreath.TaskGeometry.byte_start"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 87,
+    "name": "Gilbreath.TaskGeometry.window_endpoint"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 97,
+    "name": "Gilbreath.TaskGeometry.core_endpoint"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 106,
+    "name": "Gilbreath.TaskGeometry.generated_geometry"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 127,
+    "name": "Gilbreath.TaskGeometry.generated_root_coverage"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 140,
+    "name": "Gilbreath.TaskGeometry.generated_halo_endpoint"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 146,
+    "name": "Gilbreath.TaskGeometry.generated_halo_positive"
+  },
+  {
+    "module": "Gilbreath/TaskGeometry.lean",
+    "line": 152,
+    "name": "Gilbreath.TaskGeometry.generated_halo_flag"
+  },
+  {
+    "module": "Gilbreath/Trace.lean",
+    "line": 31,
+    "name": "Gilbreath.Trace.production_config_valid"
+  },
+  {
+    "module": "Gilbreath/Trace.lean",
+    "line": 124,
+    "name": "Gilbreath.Trace.certificateCheck_iff"
+  },
+  {
+    "module": "Gilbreath/Trace.lean",
+    "line": 128,
+    "name": "Gilbreath.Trace.checked_global_obligations"
+  },
+  {
+    "module": "Gilbreath/Trace.lean",
+    "line": 141,
+    "name": "Gilbreath.Trace.checked_chain_reaches_target"
+  },
+  {
+    "module": "Gilbreath/Trace.lean",
+    "line": 150,
+    "name": "Gilbreath.Trace.checked_trace_reaches_target"
+  },
+  {
+    "module": "Gilbreath/Trace.lean",
+    "line": 158,
+    "name": "Gilbreath.Trace.sparse_loop_last_row"
+  },
+  {
+    "module": "Gilbreath/Trace.lean",
+    "line": 166,
+    "name": "Gilbreath.Trace.incremental_checks_do_not_recheck_earlier_halos"
+  },
+  {
+    "module": "Gilbreath/Trace.lean",
+    "line": 169,
+    "name": "Gilbreath.Trace.initial_halo_is_not_checked_incrementally"
+  },
+  {
+    "module": "Gilbreath/Trace.lean",
+    "line": 172,
+    "name": "Gilbreath.Trace.uncorrected_reciprocal_is_not_exact"
+  },
+  {
+    "module": "Gilbreath/TraceChain.lean",
+    "line": 14,
+    "name": "Gilbreath.TraceChain.chain_cons_fields"
+  },
+  {
+    "module": "Gilbreath/TraceChain.lean",
+    "line": 23,
+    "name": "Gilbreath.TraceChain.chain_at_target_empty"
+  },
+  {
+    "module": "Gilbreath/TraceChain.lean",
+    "line": 36,
+    "name": "Gilbreath.TraceChain.chain_task_pairs"
+  },
+  {
+    "module": "Gilbreath/TraceChain.lean",
+    "line": 69,
+    "name": "Gilbreath.TraceChain.certificate_task_pairs"
+  },
+  {
+    "module": "Gilbreath/TraceChain.lean",
+    "line": 79,
+    "name": "Gilbreath.TraceChain.paired_record"
+  },
+  {
+    "module": "Gilbreath/TraceChain.lean",
+    "line": 91,
+    "name": "Gilbreath.TraceChain.fold_max_initial"
+  },
+  {
+    "module": "Gilbreath/TraceChain.lean",
+    "line": 99,
+    "name": "Gilbreath.TraceChain.fold_max_member"
+  },
+  {
+    "module": "Gilbreath/TraceChain.lean",
+    "line": 109,
+    "name": "Gilbreath.TraceChain.finalK_initial"
+  },
+  {
+    "module": "Gilbreath/TraceChain.lean",
+    "line": 112,
+    "name": "Gilbreath.TraceChain.finalK_record"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 14,
+    "name": "Gilbreath.row_zero"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 15,
+    "name": "Gilbreath.row_succ"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 18,
+    "name": "Gilbreath.absDiff_binary"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 22,
+    "name": "Gilbreath.absDiff_mul"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 26,
+    "name": "Gilbreath.row_locality"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 35,
+    "name": "Gilbreath.row_shift"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 41,
+    "name": "Gilbreath.row_mul"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 47,
+    "name": "Gilbreath.row_add"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 53,
+    "name": "Gilbreath.binary_propagation"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 63,
+    "name": "Gilbreath.row_scaled_tail"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 72,
+    "name": "Gilbreath.absDiff_one_twice_binary"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 78,
+    "name": "Gilbreath.finite_first_column_reduction"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 101,
+    "name": "Gilbreath.odd_gap_twice_half"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 108,
+    "name": "Gilbreath.prime_half_gap_reduction"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 119,
+    "name": "Gilbreath.finite_prime_first_column_reduction"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 134,
+    "name": "Gilbreath.row_scaled_tail_finite"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 144,
+    "name": "Gilbreath.finite_first_column_reduction_on"
+  },
+  {
+    "module": "Gilbreath/Triangle.lean",
+    "line": 166,
+    "name": "Gilbreath.finite_prime_first_column_reduction_on"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 22,
+    "name": "Gilbreath.Wheel.wheel_finite"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 29,
+    "name": "Gilbreath.Wheel.nibbles_exact"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 34,
+    "name": "Gilbreath.Wheel.residue_advance"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 37,
+    "name": "Gilbreath.Wheel.wheel_coprime"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 40,
+    "name": "Gilbreath.Wheel.residue_roundtrip"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 46,
+    "name": "Gilbreath.Wheel.phase_constants"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 51,
+    "name": "Gilbreath.Wheel.eight_phase_period"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 63,
+    "name": "Gilbreath.Wheel.host_pack_exact"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 68,
+    "name": "Gilbreath.Wheel.source_nibbles"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 74,
+    "name": "Gilbreath.Wheel.unrolled_prefix"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 90,
+    "name": "Gilbreath.Wheel.correction_exact"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 101,
+    "name": "Gilbreath.Wheel.reciprocal_estimate"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 133,
+    "name": "Gilbreath.Wheel.barrett_exact"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 140,
+    "name": "Gilbreath.Wheel.magic30_exact"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 150,
+    "name": "Gilbreath.Wheel.selectPhase_finite"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 157,
+    "name": "Gilbreath.Wheel.adjust_bounds"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 164,
+    "name": "Gilbreath.Wheel.inverse_residue_finite"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 167,
+    "name": "Gilbreath.Wheel.adjust_coprime"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 177,
+    "name": "Gilbreath.Wheel.adjust_least"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 197,
+    "name": "Gilbreath.Wheel.cpu_select_exact"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 217,
+    "name": "Gilbreath.Wheel.init_stage_bounds"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 245,
+    "name": "Gilbreath.Wheel.initBarrett_eq_reference"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 259,
+    "name": "Gilbreath.Wheel.init_packed_nonwrap"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 268,
+    "name": "Gilbreath.Wheel.init_product_lower"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 284,
+    "name": "Gilbreath.Wheel.init_product_least"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 297,
+    "name": "Gilbreath.Wheel.reciprocal_u64"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 300,
+    "name": "Gilbreath.Wheel.adjusted_multiplier_nonwrap"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 308,
+    "name": "Gilbreath.Wheel.initializer_product_spec"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 323,
+    "name": "Gilbreath.Wheel.initializer_decode"
+  },
+  {
+    "module": "Gilbreath/WheelBarrett.lean",
+    "line": 336,
+    "name": "Gilbreath.Wheel.reciprocal_high32"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 25,
+    "name": "Gilbreath.Wheel.residue_mod"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 28,
+    "name": "Gilbreath.Wheel.multiplier_step"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 34,
+    "name": "Gilbreath.Wheel.multiplier_strict"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 40,
+    "name": "Gilbreath.Wheel.multiplier_mono"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 53,
+    "name": "Gilbreath.Wheel.multiplier_strict_mono"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 56,
+    "name": "Gilbreath.Wheel.multiplier_eligible"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 66,
+    "name": "Gilbreath.Wheel.multiplier_rank"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 74,
+    "name": "Gilbreath.Wheel.rank_multiplier"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 90,
+    "name": "Gilbreath.Wheel.stateAt_value"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 106,
+    "name": "Gilbreath.Wheel.scalarStep_value"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 118,
+    "name": "Gilbreath.Wheel.stateValue_injective"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 129,
+    "name": "Gilbreath.Wheel.scalarStep_stateAt"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 137,
+    "name": "Gilbreath.Wheel.scalarRun_stateAt"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 148,
+    "name": "Gilbreath.Wheel.stateAt_byte_mono"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 159,
+    "name": "Gilbreath.Wheel.mem_scalarTrace"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 190,
+    "name": "Gilbreath.Wheel.multiplier_injective"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 196,
+    "name": "Gilbreath.Wheel.decode_hit_stateAt"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 214,
+    "name": "Gilbreath.Wheel.hit_stateAt_injective"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 222,
+    "name": "Gilbreath.Wheel.rank_bound_of_byte"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 231,
+    "name": "Gilbreath.Wheel.scalarTrace_nodup"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 251,
+    "name": "Gilbreath.Wheel.scalarTrace_complete"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 267,
+    "name": "Gilbreath.Wheel.scalarTrace_terminates"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 276,
+    "name": "Gilbreath.Wheel.rank_order"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 286,
+    "name": "Gilbreath.Wheel.scalarTrace_values_complete"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 321,
+    "name": "Gilbreath.Wheel.multiplier_startRank"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 332,
+    "name": "Gilbreath.Wheel.initialState_eq_stateAt"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 343,
+    "name": "Gilbreath.Wheel.initializedTrace_complete"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 370,
+    "name": "Gilbreath.Wheel.scalarStep_positive"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 379,
+    "name": "Gilbreath.Wheel.scalarRun_positive"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 391,
+    "name": "Gilbreath.Wheel.scalarTrace_stopped"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 401,
+    "name": "Gilbreath.Wheel.scalarTrace_split"
+  },
+  {
+    "module": "Gilbreath/WheelEnumeration.lean",
+    "line": 417,
+    "name": "Gilbreath.Wheel.decodeHit_injective"
+  },
+  {
+    "module": "Gilbreath/WheelPrimality.lean",
+    "line": 9,
+    "name": "Gilbreath.WheelPrimality.eligible_finite"
+  },
+  {
+    "module": "Gilbreath/WheelPrimality.lean",
+    "line": 12,
+    "name": "Gilbreath.WheelPrimality.eligible_iff"
+  },
+  {
+    "module": "Gilbreath/WheelPrimality.lean",
+    "line": 18,
+    "name": "Gilbreath.WheelPrimality.eligible_divisor"
+  },
+  {
+    "module": "Gilbreath/WheelPrimality.lean",
+    "line": 29,
+    "name": "Gilbreath.WheelPrimality.prime_eligible"
+  },
+  {
+    "module": "Gilbreath/WheelPrimality.lean",
+    "line": 37,
+    "name": "Gilbreath.WheelPrimality.eligible_small_prime"
+  },
+  {
+    "module": "Gilbreath/WheelPrimality.lean",
+    "line": 45,
+    "name": "Gilbreath.WheelPrimality.eligible_quotient"
+  },
+  {
+    "module": "Gilbreath/WheelPrimality.lean",
+    "line": 48,
+    "name": "Gilbreath.WheelPrimality.wheel_composite_factor"
+  },
+  {
+    "module": "Gilbreath/WheelPrimality.lean",
+    "line": 57,
+    "name": "Gilbreath.WheelPrimality.prime_tier_split"
+  },
+  {
+    "module": "Gilbreath/WheelPrimality.lean",
+    "line": 62,
+    "name": "Gilbreath.WheelPrimality.candidate_prime_iff"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 14,
+    "name": "Gilbreath.WorkDistribution.strideLoop_mem"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 36,
+    "name": "Gilbreath.WorkDistribution.strideLoop_full"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 46,
+    "name": "Gilbreath.WorkDistribution.strideLoop_sorted"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 65,
+    "name": "Gilbreath.WorkDistribution.fixed_owner"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 78,
+    "name": "Gilbreath.WorkDistribution.fixedPrograms_mem"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 103,
+    "name": "Gilbreath.WorkDistribution.phasePop_done"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 107,
+    "name": "Gilbreath.WorkDistribution.phasePop_split"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 119,
+    "name": "Gilbreath.WorkDistribution.popAt_split"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 153,
+    "name": "Gilbreath.WorkDistribution.empty_queues_eq"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 166,
+    "name": "Gilbreath.WorkDistribution.emitRun_complete"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 187,
+    "name": "Gilbreath.WorkDistribution.range_nodup"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 193,
+    "name": "Gilbreath.WorkDistribution.rangePrime_nodup"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 200,
+    "name": "Gilbreath.WorkDistribution.fixedPrograms_nodup"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 224,
+    "name": "Gilbreath.WorkDistribution.fixedPrograms_exact"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 239,
+    "name": "Gilbreath.WorkDistribution.phaseTrace_exact"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 281,
+    "name": "Gilbreath.WorkDistribution.claimStep_invariant"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 309,
+    "name": "Gilbreath.WorkDistribution.claimRun_invariant"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 316,
+    "name": "Gilbreath.WorkDistribution.halted_count_bound"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 321,
+    "name": "Gilbreath.WorkDistribution.issued_claim_bound"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 327,
+    "name": "Gilbreath.WorkDistribution.completed_claim_count"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 340,
+    "name": "Gilbreath.WorkDistribution.fresh_claims_invariant"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 343,
+    "name": "Gilbreath.WorkDistribution.source_claim_counter_u32"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 353,
+    "name": "Gilbreath.WorkDistribution.batchIndices_mem"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 366,
+    "name": "Gilbreath.WorkDistribution.dynamicPrograms_complete"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 378,
+    "name": "Gilbreath.WorkDistribution.dynamicPrograms_nodup"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 391,
+    "name": "Gilbreath.WorkDistribution.dynamicPrograms_exact"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 397,
+    "name": "Gilbreath.WorkDistribution.completed_dynamic_ownership"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 410,
+    "name": "Gilbreath.WorkDistribution.allPhasesDone_iff"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 414,
+    "name": "Gilbreath.WorkDistribution.deferred_phase_blocks_claim"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 423,
+    "name": "Gilbreath.WorkDistribution.emitRun_resume"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 448,
+    "name": "Gilbreath.WorkDistribution.emitRounds_complete"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 470,
+    "name": "Gilbreath.WorkDistribution.executionConfig_valid"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 482,
+    "name": "Gilbreath.WorkDistribution.reserve_physical_slot"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 487,
+    "name": "Gilbreath.WorkDistribution.reserveBatches_slots"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 500,
+    "name": "Gilbreath.WorkDistribution.claimStep_issued"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 506,
+    "name": "Gilbreath.WorkDistribution.claimRun_monotone"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 516,
+    "name": "Gilbreath.WorkDistribution.claimLog_exact"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 536,
+    "name": "Gilbreath.WorkDistribution.claimLog_fresh"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 545,
+    "name": "Gilbreath.WorkDistribution.allBatches_nodup"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 559,
+    "name": "Gilbreath.WorkDistribution.completed_claimWork_exact"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 578,
+    "name": "Gilbreath.WorkDistribution.dynamic_lane_assignment"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 585,
+    "name": "Gilbreath.WorkDistribution.source_batch_guard"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 589,
+    "name": "Gilbreath.WorkDistribution.fixed_cursor_increment_u32"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 605,
+    "name": "Gilbreath.WorkDistribution.batchReady_empty"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 627,
+    "name": "Gilbreath.WorkDistribution.kernelClaim_invariant"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 672,
+    "name": "Gilbreath.WorkDistribution.kernelEmit_invariant"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 703,
+    "name": "Gilbreath.WorkDistribution.kernelRun_invariant"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 715,
+    "name": "Gilbreath.WorkDistribution.freshKernel_invariant"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 724,
+    "name": "Gilbreath.WorkDistribution.completed_kernel_queues"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 749,
+    "name": "Gilbreath.WorkDistribution.kernelIndex_bound"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 764,
+    "name": "Gilbreath.WorkDistribution.kernelStep_queues"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 784,
+    "name": "Gilbreath.WorkDistribution.functionQueues_succ"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 788,
+    "name": "Gilbreath.WorkDistribution.popAt_functionQueues"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 803,
+    "name": "Gilbreath.WorkDistribution.emitRun_cons_state"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 807,
+    "name": "Gilbreath.WorkDistribution.emitRun_single_state"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 841,
+    "name": "Gilbreath.WorkDistribution.kernelChoices_remaining"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 863,
+    "name": "Gilbreath.WorkDistribution.completed_kernel_interleaving"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 880,
+    "name": "Gilbreath.WorkDistribution.functionQueues_list"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 888,
+    "name": "Gilbreath.WorkDistribution.kernel_counter_u32"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 899,
+    "name": "Gilbreath.WorkDistribution.atomicClaim32_exact"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 906,
+    "name": "Gilbreath.WorkDistribution.fixed_block_lane"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 910,
+    "name": "Gilbreath.WorkDistribution.medium_grid_partition"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 917,
+    "name": "Gilbreath.WorkDistribution.fine_record_partition"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 929,
+    "name": "Gilbreath.WorkDistribution.completed_bucket_emitter"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 946,
+    "name": "Gilbreath.WorkDistribution.completed_bucket_schedule"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 979,
+    "name": "Gilbreath.WorkDistribution.popAt_length"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 984,
+    "name": "Gilbreath.WorkDistribution.popAt_preserves_empty"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 1035,
+    "name": "Gilbreath.WorkDistribution.flushStep_invariant"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 1056,
+    "name": "Gilbreath.WorkDistribution.flushStep_length"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 1066,
+    "name": "Gilbreath.WorkDistribution.flushRun_invariant"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 1079,
+    "name": "Gilbreath.WorkDistribution.flushChoices_remaining"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 1098,
+    "name": "Gilbreath.WorkDistribution.completed_flush_interleaving"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 1113,
+    "name": "Gilbreath.WorkDistribution.completed_flush_empty"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 1127,
+    "name": "Gilbreath.WorkDistribution.kernelRun_append"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 1138,
+    "name": "Gilbreath.WorkDistribution.kernelRoundChoices_remaining"
+  },
+  {
+    "module": "Gilbreath/WorkDistribution.lean",
+    "line": 1150,
+    "name": "Gilbreath.WorkDistribution.completed_grouped_pipeline_schedule"
+  }
+]

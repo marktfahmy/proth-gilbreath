@@ -1,0 +1,53 @@
+{
+  "scope": "Repo-relative source fingerprint; not a source-to-binary provenance attestation",
+  "files": [
+    {
+      "path": "Makefile",
+      "bytes": 613,
+      "lines": 17,
+      "sha256": "8a5511032cebf72eaf91e9a1e30c991d41d57817feeeb8534f986ec78540b5e9"
+    },
+    {
+      "path": "run_sweep_1e17.sh",
+      "bytes": 807,
+      "lines": 30,
+      "sha256": "6b3880598caa89963e930af3fc552ce0398663c4bc0ec3f60e0ef0d8f44ee8a9"
+    },
+    {
+      "path": "src/common.h",
+      "bytes": 10964,
+      "lines": 283,
+      "sha256": "5bf272506348bc267e722cf97a1b40171fc133672e9d3bc0e3a32075e2adb959"
+    },
+    {
+      "path": "src/cpu_ref.h",
+      "bytes": 5677,
+      "lines": 164,
+      "sha256": "6481fafbf33ee017fda39a6a03b2f33004629adf2e6c6a29c5d9ee428fd93f8d"
+    },
+    {
+      "path": "src/gpu_sieve.cuh",
+      "bytes": 49283,
+      "lines": 1170,
+      "sha256": "7295a85ec21b4089552957f22dd9ddd3ba23bdd8e9d465a34ea726361dc2debd"
+    },
+    {
+      "path": "src/gpu_phase2.cuh",
+      "bytes": 29147,
+      "lines": 657,
+      "sha256": "087e1fbc8a04cc95960cdc0e894ab5a9692d37cf28baf7244ba3ff4f12351e6b"
+    },
+    {
+      "path": "src/main.cu",
+      "bytes": 70913,
+      "lines": 1399,
+      "sha256": "555269eddd10999ff4b7842c0bf9b50b552e4df328273569d035c7bd8a998a92"
+    },
+    {
+      "path": "src/prof_sieve.cu",
+      "bytes": 10237,
+      "lines": 228,
+      "sha256": "49f31a3b59b0ec5363b638fc49f31a9a71b841e19fe05f990ed8968974a24729"
+    }
+  ]
+}
