@@ -1,0 +1,7 @@
+name = "gilbreath_conjecture"
+version = "0.1.0"
+defaultTargets = ["Conjecture"]
+moreLeanArgs = ["-j1", "-M4096"]
+
+[[lean_lib]]
+name = "Conjecture"

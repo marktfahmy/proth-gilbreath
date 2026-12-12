@@ -1,11 +1,12 @@
 # Verification of Gilbreath's Conjecture up to $10^{17}$
 
-This repository contains the GPU verification engine, complete Lean 4.36 formal soundness proof of the verification algorithm, milestone data, and standalone replication/audit tooling for verifying **Gilbreath's Conjecture** for all primes up to **$10^{17}$**:
+This repository contains the GPU verification engine, complete Lean 4.36 formal soundness proof of the verification algorithm, Lean 4.36 formal analytical reductions and structural obstructions for the conjecture itself, milestone data, and standalone replication/audit tooling for **Gilbreath's Conjecture** up to **$10^{17}$**:
 
 - **Certified range:** $[2,\, 10^{17}]$ ($\pi(10^{17}) = 2{,}623{,}557{,}157{,}654{,}233$, exact match to OEIS A006880)
 - **Observed bounds:** Global $G = 1199$, global window settlement $K = 1199 \le W = 4096$, maximal prime gap $= 1220$
 - **Super-segments audited:** `6,209,576` contiguous blocks with `0` overflows, `0` unresolved windows, and `0` seam mismatches
-- **Algorithm verification:** **58 Lean 4 modules / 1,237 public theorems** verified at kernel trust level 0 (`-t0`, standard axioms only: `propext`, `Classical.choice`, `Quot.sound`)
+- **Algorithm soundness proof (`lean_proof/`):** **58 Lean 4 modules / 1,237 public theorems** verified at kernel trust level 0 (`-t0`, standard axioms only: `propext`, `Classical.choice`, `Quot.sound`)
+- **Analytical reductions & obstructions (`lean_conjecture/`):** **104 Lean 4 files / 601 audited theorems** (including sweep-bridge adapters connecting `Gilbreath.Problem.GilbreathBelow X` to tail/reduction hypotheses) verified at `-t0` with standard axioms only
 
 For full mathematical and engineering details, see [ALGORITHM_REPORT.md](ALGORITHM_REPORT.md).
 
@@ -34,12 +35,18 @@ For full mathematical and engineering details, see [ALGORITHM_REPORT.md](ALGORIT
 │   ├── trace_snapshot.json    # Full structural audit JSON for all 6,209,576 completed blocks
 │   ├── blocks.tsv.sha256      # SHA-256 checksums for blocks.tsv and blocks.tsv.zst
 │   └── verify_and_bench.log   # Recorded 10^13 verification and 2-GPU benchmark output
-└── lean_proof/                # Complete Lean 4.36 formal soundness proof of the verification algorithm
-    ├── Gilbreath.lean
-    ├── Gilbreath/*.lean       # 58 kernel-verified Lean 4 modules (1,237 public theorems)
-    ├── verify.sh              # Clean rebuild + trust-level-0 axiom & source-manifest audit
-    ├── check_trace.py         # Full structural & seam verifier for checkpoint/blocks.tsv
-    └── ...
+├── lean_proof/                # Complete Lean 4.36 formal soundness proof of the verification algorithm
+│   ├── Gilbreath.lean
+│   ├── Gilbreath/*.lean       # 58 kernel-verified Lean 4 modules (1,237 public theorems)
+│   ├── verify.sh              # Clean rebuild + trust-level-0 axiom & source-manifest audit
+│   ├── check_trace.py         # Full structural & seam verifier for checkpoint/blocks.tsv
+│   └── ...
+└── lean_conjecture/           # Lean 4.36 analytical reductions, structural theorems & obstructions
+    ├── Conjecture.lean        # Root library importing all 97 mathematical modules
+    ├── Conjecture/*.lean      # 101 modules (97 mathematical + 4 trust-level-0 axiom audit files)
+    ├── integration/           # SweepAdapter.lean & NeonSweepAdapter.lean (bridges to lean_proof)
+    ├── verify.sh              # Clean rebuild + trust-level-0 audit across all modules & adapters
+    └── check_axioms.py        # Prohibited-keyword scan and -t0 axiom log checker
 ```
 
 Every script resolves paths dynamically relative to the repository root, so you can clone this repository into **any directory** and run every command below without modifying any file.
@@ -84,9 +91,11 @@ make spot_check
 
 ---
 
-## 2. Reproducing the Lean 4 Formal Algorithm Proof (`-t0`)
+## 2. Reproducing the Lean 4 Proofs (`-t0`)
 
-Requires [elan](https://github.com/leanprover/elan) (which automatically installs the toolchain pinned in `lean_proof/lean-toolchain`, `leanprover/lean4:v4.36.0`) and Python 3.
+Requires [elan](https://github.com/leanprover/elan) (which automatically installs the toolchain pinned in `lean-toolchain`, `leanprover/lean4:v4.36.0`) and Python 3.
+
+### Algorithm Soundness Proof (`lean_proof/`)
 
 ```bash
 ./lean_proof/verify.sh
@@ -98,6 +107,18 @@ This executes:
 3. Trust-level-0 kernel audit (`lake env lean -j1 -M4096 -t0 Gilbreath/AxiomsAudit.lean`).
 4. `check_dependencies.py` — verifies all **1,237** theorems depend strictly on `{propext, Classical.choice, Quot.sound}` and that `Gilbreath.gilbreath_algorithm_sound` is checked.
 5. `verify_artifacts.py` — verifies clean build logs, zero prohibited keywords (`sorry`, `admit`, `axiom`, `ofReduceBool`, `trustCompiler`), and exact SHA-256 hashes of all production source files in `lean_proof/source_manifest.json`.
+
+### Analytical Reductions & Obstructions (`lean_conjecture/`)
+
+```bash
+./lean_conjecture/verify.sh
+```
+
+This builds all **97** mathematical modules in `lean_conjecture/Conjecture/` (auto-building `lean_proof`'s `Gilbreath.Problem` if needed for the cross-package integration bridges), checks all 4 axiom audit files and both `integration/` sweep adapters at trust level 0 (`-t0`), and runs `check_axioms.py` to confirm all **601** audited declarations use strictly `{propext, Classical.choice, Quot.sound}` with zero prohibited keywords. Highlights include:
+- Extremal difference-cone rigidity, multiscale ternary-cone reductions, single-ancestor and sublinear/linear stepdown reductions, and finite-sweep bridge theorems (`Extremal.lean`, `Multiscale.lean`, `SublinearCap.lean`, `LinearStepdown.lean`, `SingleAncestor.lean`, `integration/`).
+- Sparse sampled divisibility cost, annular first-moment density reductions, positive precursor bounds, and patch amplification (`MeshContent.lean`, `AnnularContent.lean`, `PositiveRuns.lean`, `PatchGrowth.lean`).
+- Moving-origin binary Newton interpolation, unconditional all-path bending, and quiet-window period bounds (`ExploreNewton.lean`, `BendWindows.lean`).
+- Sharp wheel/admissibility obstructions, noisy guarded tile erosion, and dyadic resonance lower bounds (`Periodic.lean`, `Admissibility.lean`, `Wheel210.lean`, `Wheel2310.lean`, `ExploreLab*.lean`).
 
 ---
 

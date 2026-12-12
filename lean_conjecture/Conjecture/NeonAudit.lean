@@ -1,0 +1,112 @@
+import Conjecture.SublinearCap
+import Conjecture.DeepBlockEntropy
+import Conjecture.LinearStepdown
+import Conjecture.SingleAncestor
+import Conjecture.RootLyapunov
+import Conjecture.OrigamiFold
+
+-- Conjecture.SublinearCap
+#print axioms Conjecture.SublinearCap.nextPow2Exp_spec
+#print axioms Conjecture.SublinearCap.exists_pow2_between
+#print axioms Conjecture.SublinearCap.even_row_hasPrimeColorPeriod
+#print axioms Conjecture.SublinearCap.halfRoot_le_one_of_noPeriod
+#print axioms Conjecture.SublinearCap.observation_R_pointwise
+#print axioms Conjecture.SublinearCap.observation_R_tail
+#print axioms Conjecture.SublinearCap.observation_R_of_windowCapTwo
+#print axioms Conjecture.SublinearCap.observation_R_power_pointwise
+#print axioms Conjecture.SublinearCap.observation_R_power
+#print axioms Conjecture.SublinearCap.vertical_even_to_horizontal
+#print axioms Conjecture.SublinearCap.odd_visit_of_noPeriod
+#print axioms Conjecture.SublinearCap.odd_visit_of_noShortPeriods
+#print axioms Conjecture.SublinearCap.odd_visit_of_noShortPowerPeriods
+#print axioms Conjecture.SublinearCap.lt_of_noShortPeriods
+#print axioms Conjecture.SublinearCap.fullRoot_stays_one
+#print axioms Conjecture.SublinearCap.fullRoot_odd_descent_step
+#print axioms Conjecture.SublinearCap.fullRoot_nonincreasing
+#print axioms Conjecture.SublinearCap.eventual_gilbreath_of_tail_binary_and_odd_visits
+#print axioms Conjecture.SublinearCap.eventual_gilbreath_of_tail_binary
+#print axioms Conjecture.SublinearCap.eventual_gilbreath_of_tail_binary_power
+#print axioms Conjecture.SublinearCap.observation_R_eventual_gilbreath
+#print axioms Conjecture.SublinearCap.observation_R_power_eventual_gilbreath
+#print axioms Conjecture.SublinearCap.observation_R_gilbreath
+#print axioms Conjecture.SublinearCap.observation_R_power_gilbreath
+#print axioms Conjecture.SublinearCap.observation_R_gilbreath_of_windowCapTwo
+#print axioms Conjecture.SublinearCap.observation_R_power_gilbreath_of_windowCapTwo
+
+-- Conjecture.DeepBlockEntropy
+#print axioms Conjecture.DeepBlockEntropy.endpointFold_succ_absDiff_eq_one
+#print axioms Conjecture.DeepBlockEntropy.twoValued_antiAdjacent
+#print axioms Conjecture.DeepBlockEntropy.antiAdjacent_filter_count
+#print axioms Conjecture.DeepBlockEntropy.boundedPrefixes_length
+#print axioms Conjecture.DeepBlockEntropy.boundedPrefixes_mem
+#print axioms Conjecture.DeepBlockEntropy.boundedExtensions_spec
+#print axioms Conjecture.DeepBlockEntropy.deep_antiAdjacent_word_count
+#print axioms Conjecture.DeepBlockEntropy.deep_twoValued_word_count
+#print axioms Conjecture.DeepBlockEntropy.deep_any_nonbinary_twoValued_word_count
+#print axioms Conjecture.DeepBlockEntropy.endpointFold_le_scanB_general
+#print axioms Conjecture.DeepBlockEntropy.endpointFold_le_scanB
+#print axioms Conjecture.DeepBlockEntropy.endpointBounds_scanB_general
+#print axioms Conjecture.DeepBlockEntropy.endpointBounds_scanB
+#print axioms Conjecture.DeepBlockEntropy.endpointFold_unique_above_scanB
+#print axioms Conjecture.DeepBlockEntropy.endpointFold_unique_iff_gt_scanB
+
+-- Conjecture.LinearStepdown
+#print axioms Conjecture.LinearStepdown.extremal_stepdown_row
+#print axioms Conjecture.LinearStepdown.extremal_stepdown_row_nonzero
+#print axioms Conjecture.LinearStepdown.schedRow_mono
+#print axioms Conjecture.LinearStepdown.schedRow_const
+#print axioms Conjecture.LinearStepdown.variable_stepdown
+#print axioms Conjecture.LinearStepdown.variable_stepdown_nonzero
+#print axioms Conjecture.LinearStepdown.linear_stepdown_cap_two
+#print axioms Conjecture.LinearStepdown.linear_stepdown_cap_one
+#print axioms Conjecture.LinearStepdown.linear_stepdown_halfRoot_le_one
+#print axioms Conjecture.LinearStepdown.windowCapTwo_of_HStarStepdown
+#print axioms Conjecture.LinearStepdown.eventual_gilbreath_of_HStarStepdown
+#print axioms Conjecture.LinearStepdown.eventual_gilbreath_of_HStarStepdown_power
+#print axioms Conjecture.LinearStepdown.gilbreath_of_HStarStepdown
+#print axioms Conjecture.LinearStepdown.gilbreath_of_HStarStepdown_power
+
+-- Conjecture.SingleAncestor
+#print axioms Conjecture.SingleAncestor.cutAncestor_bounds
+#print axioms Conjecture.SingleAncestor.leaf_zero_mono_depth
+#print axioms Conjecture.SingleAncestor.cutAncestor_mono_depth
+#print axioms Conjecture.SingleAncestor.halfRoot_le_one_of_single_ancestor
+#print axioms Conjecture.SingleAncestor.singleAncestorCapTwo_of_windowCapTwo
+#print axioms Conjecture.SingleAncestor.singleAncestor_observation_R_tail
+#print axioms Conjecture.SingleAncestor.singleAncestor_observation_R_power
+#print axioms Conjecture.SingleAncestor.singleAncestor_observation_R_eventual_gilbreath
+#print axioms Conjecture.SingleAncestor.singleAncestor_observation_R_power_eventual_gilbreath
+#print axioms Conjecture.SingleAncestor.singleAncestor_observation_R_gilbreath
+#print axioms Conjecture.SingleAncestor.singleAncestor_observation_R_power_gilbreath
+#print axioms Conjecture.SingleAncestor.fullRoot_invariant_cap
+#print axioms Conjecture.SingleAncestor.eventual_fullRoot_cap_of_half_cap_and_odd_visits
+#print axioms Conjecture.SingleAncestor.eventual_fullRoot_cap_of_single_ancestor
+#print axioms Conjecture.SingleAncestor.infinitely_many_units_of_single_ancestor_three
+
+-- Conjecture.RootLyapunov
+#print axioms Conjecture.RootLyapunov.fullRoot_le_two_maxGap_sub_one
+#print axioms Conjecture.RootLyapunov.fullRoot_eq_two_mul_rootExcess_add_one
+#print axioms Conjecture.RootLyapunov.rootExcess_eq_zero_iff
+#print axioms Conjecture.RootLyapunov.rootExcess_step
+#print axioms Conjecture.RootLyapunov.rootExcess_sharpened_drift_step
+#print axioms Conjecture.RootLyapunov.sumRange_mono
+#print axioms Conjecture.RootLyapunov.sumRange_add
+#print axioms Conjecture.RootLyapunov.rootExcess_sharpened_drift_interval
+#print axioms Conjecture.RootLyapunov.unit_visit_of_sharpened_drift
+#print axioms Conjecture.RootLyapunov.gain12_ge_parity_sub_excess2
+#print axioms Conjecture.RootLyapunov.sumOddBit_add_sumExcess3_le
+#print axioms Conjecture.RootLyapunov.unit_visit_of_odd_drift
+#print axioms Conjecture.RootLyapunov.no_units_excess2_lower
+#print axioms Conjecture.RootLyapunov.tip_defect_excess2_le_scan_sub_one
+#print axioms Conjecture.RootLyapunov.unit_visit_of_corridor_scan
+#print axioms Conjecture.RootLyapunov.parityPathBound_spec
+#print axioms Conjecture.RootLyapunov.pathGain_le_gain12_of_parityPathBound
+#print axioms Conjecture.RootLyapunov.rootExcess_step_of_parityPathBound
+#print axioms Conjecture.RootLyapunov.unit_visit_of_parityPathBound
+
+-- Conjecture.OrigamiFold
+#print axioms Conjecture.OrigamiFold.endpointFold_affine_or_mirror
+#print axioms Conjecture.OrigamiFold.weighted_antiAdjacent_bound
+#print axioms Conjecture.OrigamiFold.disjoint_adj_pairs_filter_count
+#print axioms Conjecture.OrigamiFold.three_no_three_consecutive_coprime
+#print axioms Conjecture.OrigamiFold.disjointAdjPairs_of_no_three_consecutive
