@@ -96,6 +96,8 @@ def main() -> None:
         "astra63_explore_audit.log",
         "astra63_cht_audit.log",
         "erh_persistence_audit.log",
+        "grh_branch_audit.log",
+        "post_grh_audit.log",
         "sweep_adapter.log",
         "neon_sweep_adapter.log",
     ]

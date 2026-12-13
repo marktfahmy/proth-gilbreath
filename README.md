@@ -6,7 +6,7 @@ This repository contains the GPU verification engine, complete Lean 4.36 formal 
 - **Observed bounds:** Global $G = 1199$, global window settlement $K = 1199 \le W = 4096$, maximal prime gap $= 1220$
 - **Super-segments audited:** `6,209,576` contiguous blocks with `0` overflows, `0` unresolved windows, and `0` seam mismatches
 - **Algorithm soundness proof (`lean_proof/`):** **58 Lean 4 modules / 1,237 public theorems** verified at kernel trust level 0 (`-t0`, standard axioms only: `propext`, `Classical.choice`, `Quot.sound`)
-- **Analytical reductions & obstructions (`lean_conjecture/`):** **114 Lean 4 files / 631 audited theorems** (including sweep-bridge adapters connecting `Gilbreath.Problem.GilbreathBelow X` to tail/reduction hypotheses) verified at `-t0` with standard axioms only
+- **Analytical reductions & obstructions (`lean_conjecture/`):** **128 Lean 4 files / 670 audited theorems** (including sweep-bridge adapters connecting `Gilbreath.Problem.GilbreathBelow X` to tail/reduction hypotheses) verified at `-t0` with standard axioms only
 
 For full mathematical and engineering details, see [ALGORITHM_REPORT.md](ALGORITHM_REPORT.md).
 
@@ -42,8 +42,8 @@ For full mathematical and engineering details, see [ALGORITHM_REPORT.md](ALGORIT
 │   ├── check_trace.py         # Full structural & seam verifier for checkpoint/blocks.tsv
 │   └── ...
 └── lean_conjecture/           # Lean 4.36 analytical reductions, structural theorems & obstructions
-    ├── Conjecture.lean        # Root library importing all 105 mathematical modules
-    ├── Conjecture/*.lean      # 111 modules (105 mathematical + 6 trust-level-0 axiom audit files)
+    ├── Conjecture.lean        # Root library importing all 117 mathematical modules
+    ├── Conjecture/*.lean      # 125 modules (117 mathematical + 8 trust-level-0 axiom audit files)
     ├── integration/           # SweepAdapter.lean & NeonSweepAdapter.lean (bridges to lean_proof)
     ├── verify.sh              # Clean rebuild + trust-level-0 audit across all modules & adapters
     └── check_axioms.py        # Prohibited-keyword scan and -t0 axiom log checker
@@ -114,10 +114,12 @@ This executes:
 ./lean_conjecture/verify.sh
 ```
 
-This builds all **105** mathematical modules in `lean_conjecture/Conjecture/` (auto-building `lean_proof`'s `Gilbreath.Problem` if needed for the cross-package integration bridges), checks all 6 axiom audit files and both `integration/` sweep adapters at trust level 0 (`-t0`), and runs `check_axioms.py` to confirm all **631** audited declarations use strictly `{propext, Classical.choice, Quot.sound}` with zero prohibited keywords. Highlights include:
+This builds all **117** mathematical modules in `lean_conjecture/Conjecture/` (auto-building `lean_proof`'s `Gilbreath.Problem` if needed for the cross-package integration bridges), checks all 8 axiom audit files and both `integration/` sweep adapters at trust level 0 (`-t0`), and runs `check_axioms.py` to confirm all **670** audited declarations use strictly `{propext, Classical.choice, Quot.sound}` with zero prohibited keywords. Highlights include:
 - Extremal difference-cone rigidity, multiscale ternary-cone reductions, single-ancestor and sublinear/linear stepdown reductions, and finite-sweep bridge theorems (`Extremal.lean`, `Multiscale.lean`, `SublinearCap.lean`, `LinearStepdown.lean`, `SingleAncestor.lean`, `integration/`).
 - Localized sparse deterministic inverse theorem (`PaletteProjection.lean`), sorted endpoint peeling and adjacent-pair box covers (`SortedPeel.lean`), and 4-row noisy-guard amplitude drift (`GuardDrift.lean`).
 - Height-adaptive persistence budgets, jump-weighted local projections, dyadic mismatch transfers, and odd-segment mass bounds (`AdaptivePersistence.lean`, `JumpProjection.lean`, `RankObstructions.lean`, `OddSegmentMass.lean`).
+- Integer-marker square reductions, two-step and arbitrary-window optimal boundary return balances, divisible-run precursor birth, power-of-two gcd descent, and dyadic power-bound automation (`MarkerSquares.lean`, `BoundaryPairs.lean`, `WindowReturn.lean`, `PowerBands.lean`, `RunBirth.lean`, `DyadicMargins.lean`).
+- Restart sorted deletions, sliding-window binary trace prescription, dyadic periodic zero-row resets, two-scale rank energy, complementary filter energy, and interior-seed residue locking (`PeelFromCut.lean`, `TracePrescription.lean`, `PeriodicReset.lean`, `RankEnergy.lean`, `ComplementaryEnergy.lean`, `ResidueLock.lean`).
 - Sparse sampled divisibility cost, annular first-moment density reductions, positive precursor bounds, and patch amplification (`MeshContent.lean`, `AnnularContent.lean`, `PositiveRuns.lean`, `PatchGrowth.lean`).
 - Moving-origin binary Newton interpolation, unconditional all-path bending, and quiet-window period bounds (`ExploreNewton.lean`, `BendWindows.lean`).
 - Sharp wheel/admissibility obstructions, delayed dyadic-stretched palettes, noisy guarded tile erosion, and dyadic resonance lower bounds (`Periodic.lean`, `Admissibility.lean`, `Wheel210.lean`, `Wheel2310.lean`, `BlockStretch.lean`, `ExploreLab*.lean`).

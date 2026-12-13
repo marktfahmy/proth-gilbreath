@@ -80,3 +80,15 @@ import Conjecture.AdaptivePersistence
 import Conjecture.JumpProjection
 import Conjecture.RankObstructions
 import Conjecture.OddSegmentMass
+import Conjecture.MarkerSquares
+import Conjecture.DyadicMargins
+import Conjecture.RunBirth
+import Conjecture.BoundaryPairs
+import Conjecture.PeelFromCut
+import Conjecture.WindowReturn
+import Conjecture.PowerBands
+import Conjecture.RankEnergy
+import Conjecture.ResidueLock
+import Conjecture.ComplementaryEnergy
+import Conjecture.TracePrescription
+import Conjecture.PeriodicReset
