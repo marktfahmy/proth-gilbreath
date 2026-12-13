@@ -76,3 +76,7 @@ import Conjecture.PaletteProjection
 import Conjecture.SortedPeel
 import Conjecture.GuardDrift
 import Conjecture.BlockStretch
+import Conjecture.AdaptivePersistence
+import Conjecture.JumpProjection
+import Conjecture.RankObstructions
+import Conjecture.OddSegmentMass
