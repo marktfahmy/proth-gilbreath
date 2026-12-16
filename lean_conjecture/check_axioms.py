@@ -98,6 +98,10 @@ def main() -> None:
         "erh_persistence_audit.log",
         "grh_branch_audit.log",
         "post_grh_audit.log",
+        "turn_round_audit.log",
+        "refined_turns_audit.log",
+        "extensions_audit.log",
+        "density_one_audit.log",
         "sweep_adapter.log",
         "neon_sweep_adapter.log",
     ]

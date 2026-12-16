@@ -43,6 +43,10 @@ echo "Running trust-level-0 (-t0) kernel axiom audits..."
 "${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 Conjecture/ERHPersistenceAudit.lean > .lake/verification/erh_persistence_audit.log
 "${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 Conjecture/GRHBranchAudit.lean > .lake/verification/grh_branch_audit.log
 "${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 Conjecture/PostGRHAudit.lean > .lake/verification/post_grh_audit.log
+"${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 Conjecture/TurnRoundAudit.lean > .lake/verification/turn_round_audit.log
+"${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 Conjecture/RefinedTurnsAudit.lean > .lake/verification/refined_turns_audit.log
+"${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 Conjecture/ExtensionsAudit.lean > .lake/verification/extensions_audit.log
+"${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 Conjecture/DensityOneAudit.lean > .lake/verification/density_one_audit.log
 
 LEAN_PATH="$PROOF_LIB${LEAN_PATH:+:$LEAN_PATH}" \
   "${RUN_PREFIX[@]}" "$LAKE" env lean -j1 -M4096 -t0 integration/SweepAdapter.lean > .lake/verification/sweep_adapter.log

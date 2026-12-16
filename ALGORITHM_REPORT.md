@@ -22,7 +22,7 @@ The global settlement depth is recorded by Odlyzko's quantity $G(N) = \max_{1 \l
 
 ## 2. Two-Phase GPU Verification Engine
 
-The verification engine (`src/main.cu`, `src/gpu_sieve.cuh`, `src/gpu_phase2.cuh`, `src/common.h`, `src/cpu_ref.h`) partitions $[1{,}966{,}080,\, 10^{17})$ into **6,209,576** contiguous **super-segments**, each using `N_SEG = 8192` wheel segments of `SEG_BYTES = 65536` bytes ($65536 \times 30 = 1{,}966{,}080$ integers per segment): **8,191 core segments** ($16{,}104{,}161{,}280$ core integers per full super-segment) plus a **1-segment trailing halo** ($1{,}966{,}080$ integers; $16{,}106{,}127{,}360$ integers total) that overlaps the first segment of the immediately following super-segment, guaranteeing seamless causal overlap across boundaries (`minimum_halo_primes = 49,493 >> W = 4096`).
+The verification engine (`src/main.cu`, `src/gpu_sieve.cuh`, `src/gpu_phase2.cuh`, `src/common.h`, `src/cpu_ref.h`) partitions $[1{,}966{,}080, 10^{17})$ into **6,209,576** contiguous **super-segments**, each using `N_SEG = 8192` wheel segments of `SEG_BYTES = 65536` bytes ($65536 \times 30 = 1{,}966{,}080$ integers per segment): **8,191 core segments** ($16{,}104{,}161{,}280$ core integers per full super-segment) plus a **1-segment trailing halo** ($1{,}966{,}080$ integers; $16{,}106{,}127{,}360$ integers total) that overlaps the first segment of the immediately following super-segment, guaranteeing seamless causal overlap across boundaries (`minimum_halo_primes = 49,493 >> W = 4096`).
 
 The initial interval $[2, 3{,}932{,}160)$ is verified independently on the host CPU via exact `int64_t` arithmetic (`cpu_verify_first_column` through $W = 4096$ and `cpu_gilbreath_dense`), overlapping the first segment of `super_id = 0` (`first_p = 1,966,123`, `first_seg_last_p = 3,932,153`, `first_seg_cnt = 132,132`).
 
@@ -88,7 +88,7 @@ The production sweep ran on **2× NVIDIA H100 NVL (94 GB HBM3)** GPUs (`--nseg 8
 
 ### Offline Structural Audit of `blocks.tsv` (`data/trace_snapshot.json`)
 Running `lean_proof/check_trace.py` on the completed 1,328,428,876-byte checkpoint file (`SHA-256: bd27332698495ade4bf3b9d34505252fab358c5c2a591406c0c2800262526d6b`) confirmed:
-- **6,209,576 / 6,209,576** contiguous matching super-segment records covering $[1{,}966{,}080,\, 10^{17}]$ with **0 structural or seam errors**.
+- **6,209,576 / 6,209,576** contiguous matching super-segment records covering $[1{,}966{,}080, 10^{17}]$ with **0 structural or seam errors**.
 - **Exact endpoint count:** `cumulative_reported_primes = 2,623,557,157,654,233` (`source_endpoint_count_matches = true`, `complete_to_target = true`).
 - **Minimum halo primes:** `49,493` (at `super_id = 6,000,755`), exceeding the $W = 4096$ causal overlap requirement by more than $12\times$.
 - **Independent CPU prefix verification:** Confirmed `core_primes = 146,605`, `halo_primes = 132,132`, `first_column_through = 4096`, `k_window = 127`, `core_max_k = 113`.
