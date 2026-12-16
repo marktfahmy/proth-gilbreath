@@ -3,7 +3,7 @@
 This repository contains the GPU verification engine, complete Lean 4.36 formal soundness proof of the verification algorithm, Lean 4.36 formal analytical reductions and structural obstructions for the conjecture itself, milestone data, and standalone replication/audit tooling for **Gilbreath's Conjecture** up to **$10^{17}$**:
 
 - **Certified range:** $[2, 10^{17}]$ ($\pi(10^{17}) = 2{,}623{,}557{,}157{,}654{,}233$, exact match to OEIS A006880)
-- **Observed bounds:** Global $G = 1199$, global window settlement $K = 1199 \le W = 4096$, maximal prime gap $= 1220$
+- **Observed bounds:** Global $G = 1199$, global window settlement $K = 1199 \le W = 4096$, maximal prime gap = $1220$
 - **Super-segments audited:** `6,209,576` contiguous blocks with `0` overflows, `0` unresolved windows, and `0` seam mismatches
 - **Algorithm soundness proof (`lean_proof/`):** **58 Lean 4 modules / 1,237 public theorems** verified at kernel trust level 0 (`-t0`, standard axioms only: `propext`, `Classical.choice`, `Quot.sound`)
 - **Analytical reductions & obstructions (`lean_conjecture/`):** **194 Lean 4 files / 1,035 audited theorems** (179 mathematical modules + 12 `-t0` axiom audit drivers + 2 sweep-bridge adapters connecting `Gilbreath.Problem.GilbreathBelow X` to tail/reduction hypotheses + root `Conjecture.lean`) verified at `-t0` with standard axioms only
@@ -142,7 +142,7 @@ make CUDA_ARCH=sm_90
 TEST_GPU=0 BENCH_GPUS=0,1 ./run_verify_and_bench.sh
 ```
 
-On an H100 NVL, the contiguous $[2, 10^{13}]$ verification reproduces Odlyzko's 1993 record ($\pi(10^{13}) = 346{,}065{,}536{,}839$, $G = 635$, max gap $= 674$) in ~25 seconds alongside all CPU-vs-GPU window tests.
+On an H100 NVL, the contiguous $[2, 10^{13}]$ verification reproduces Odlyzko's 1993 record ($\pi(10^{13}) = 346{,}065{,}536{,}839$, $G = 635$, max gap = $674$) in ~25 seconds alongside all CPU-vs-GPU window tests.
 
 ### Run the Contiguous Sweep to $10^{17}$
 
